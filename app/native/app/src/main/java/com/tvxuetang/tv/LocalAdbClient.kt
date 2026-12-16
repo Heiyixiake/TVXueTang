@@ -179,7 +179,7 @@ internal class LocalAdbClient private constructor(
 
     companion object {
         private const val LOOPBACK = "127.0.0.1"
-        private const val USER_HOST = "remote@learnontv"
+        private const val USER_HOST = "remote@tvxuetang"
         private const val A_CNXN = 0x4e584e43
         private const val A_OPEN = 0x4e45504f
         private const val A_OKAY = 0x59414b4f

@@ -154,7 +154,7 @@ internal fun LanServer.registerDeviceRoutes() {
     }
     router.get("/api/logs/export") { ctx ->
         val stamp = SimpleDateFormat("yyyyMMdd-HHmm", Locale.US).format(Date())
-        reply(ctx.out, 200, "application/zip", Diag.export(context), mapOf("Content-Disposition" to "attachment; filename=\"learnontv-logs-$stamp.zip\""), ctx.headers["origin"])
+        reply(ctx.out, 200, "application/zip", Diag.export(context), mapOf("Content-Disposition" to "attachment; filename=\"tvxuetang-logs-$stamp.zip\""), ctx.headers["origin"])
     }
     router.get("/api/device") { ctx ->
         val clock = store.clockReading()

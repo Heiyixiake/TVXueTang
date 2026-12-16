@@ -10,7 +10,7 @@ import java.util.ArrayDeque
 import java.util.concurrent.Executors
 
 /**
- * 局域网 mDNS / DNS-SD（`_learnontv._tcp.`）自动发现与广播，与 UDP 18099 互补并行。
+ * 局域网 mDNS / DNS-SD（`_tvxuetang._tcp.`）自动发现与广播，与 UDP 18099 互补并行。
  *
  * 特点：
  * - 零三方依赖，仅调用 Android 系统 `NsdManager`（走系统 `mdnsd` / Connectivity，无需多播权限）；
@@ -19,7 +19,7 @@ import java.util.concurrent.Executors
  * - 老旧精简电视 ROM 缺少或异常中止 `mdnsd` 时全部 `runCatching` 静默降级，绝不影响 UDP 通道。
  */
 object MdnsDiscovery {
-    const val SERVICE_TYPE = "_learnontv._tcp."
+    const val SERVICE_TYPE = "_tvxuetang._tcp."
     private const val SERVICE_NAME_PREFIX = "TVXueTang-"
 
     private val lock = Any()

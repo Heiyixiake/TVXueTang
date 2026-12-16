@@ -14,7 +14,7 @@ import java.util.concurrent.ConcurrentHashMap
 
 class LocalStore(
     context: Context,
-    databaseName: String = "learnontv.db",
+    databaseName: String = "tvxuetang.db",
     private val readBootCount: () -> Int = {
         try {
             android.provider.Settings.Global.getInt(context.contentResolver, "boot_count", -1)
@@ -106,7 +106,7 @@ class LocalStore(
     /** 测试库使用独立目录，避免回归测试清理媒体时伤到家庭题库的图片。 */
     val mediaDir: File = File(
         appContext.filesDir,
-        if (databaseName == "learnontv.db") "media"
+        if (databaseName == "tvxuetang.db") "media"
         else "media_" + databaseName.replace(Regex("[^A-Za-z0-9_.-]"), "_")
     )
 

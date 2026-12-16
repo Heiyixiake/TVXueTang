@@ -29,7 +29,7 @@ internal fun buildScopedSyncPayloadImpl(source: JSONObject, scopes: Set<String>)
     val validScopes = normalizeSyncScopesImpl(scopes)
     require(validScopes.isNotEmpty()) { "请至少选择一项需要同步的内容" }
     val out = JSONObject()
-        .put("format", "learnontv-backup")
+        .put("format", "tvxuetang-backup")
         .put("version", source.optInt("version", 1))
         .put("exportedAt", source.optLong("exportedAt", System.currentTimeMillis()))
         .put("appVersion", source.optString("appVersion", BuildConfig.VERSION_NAME))

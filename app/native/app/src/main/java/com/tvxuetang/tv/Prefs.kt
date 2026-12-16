@@ -11,7 +11,7 @@ object Prefs {
     private fun sp(c: Context) = c.getSharedPreferences(FILE, Context.MODE_PRIVATE)
 
     
-    fun localPort(c: Context): Int = sp(c).getInt("local_port", 8099)
+    fun localPort(c: Context): Int = sp(c).getInt("local_port", 8199)
     fun setLocalPort(c: Context, port: Int) = sp(c).edit().putInt("local_port", port).apply()
 
     fun localBase(c: Context): String = "http://127.0.0.1:" + localPort(c) + "/"

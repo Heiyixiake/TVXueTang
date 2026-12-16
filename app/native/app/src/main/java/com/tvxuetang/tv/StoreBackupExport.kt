@@ -83,7 +83,7 @@ internal fun LocalStore.exportBackupImpl(includeQuestions: Boolean): JSONObject 
     }
     val bankAuto = BankAutomation.settings(this).apply { remove("running") }
     return JSONObject()
-        .put("format", "learnontv-backup")
+        .put("format", "tvxuetang-backup")
         .put("version", 1)
         .put("exportedAt", System.currentTimeMillis())
         .put("appVersion", BuildConfig.VERSION_NAME)
@@ -107,7 +107,7 @@ internal fun LocalStore.exportScopedSyncImpl(scopes: Set<String>): JSONObject {
     require(validScopes.isNotEmpty()) { "请至少选择一项需要同步的内容" }
     ensureDefaultChild()
     val source = JSONObject()
-        .put("format", "learnontv-backup")
+        .put("format", "tvxuetang-backup")
         .put("version", 1)
         .put("exportedAt", System.currentTimeMillis())
         .put("appVersion", BuildConfig.VERSION_NAME)

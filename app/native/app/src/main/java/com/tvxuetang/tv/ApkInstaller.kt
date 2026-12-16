@@ -414,7 +414,7 @@ object ApkInstaller {
     private fun legacyReadableFile(ctx: Context, file: File): File {
         val extDir = try { ctx.externalCacheDir } catch (_: Exception) { null }
         if (extDir != null && (extDir.exists() || extDir.mkdirs())) {
-            val shared = File(extDir, "learnontv-update.apk")
+            val shared = File(extDir, "tvxuetang-update.apk")
             val copied = runCatching {
                 file.inputStream().use { input ->
                     shared.outputStream().use { output -> input.copyTo(output, 64 * 1024) }

@@ -87,10 +87,12 @@
       });
       if (lastRow && submitIndex >= 0) { setFocus(submitIndex); return true; }
     }
-    var rect = current.getBoundingClientRect();
-    list.forEach(function (el, i) {
-      if (i === index) return;
-      var r = el.getBoundingClientRect(), dx = r.left + r.width / 2 - rect.left - rect.width / 2, dy = r.top + r.height / 2 - rect.top - rect.height / 2;
+    // 一次性读取所有元素坐标再计算：避免在循环里穿插 DOM 读写触发强制重排（遥控器移动发钝的主因之一）。
+    var rects = list.map(function (el) { return el.getBoundingClientRect(); });
+    var rect = rects[index];
+    for (var i = 0; i < list.length; i++) {
+      if (i === index) continue;
+      var r = rects[i], dx = r.left + r.width / 2 - rect.left - rect.width / 2, dy = r.top + r.height / 2 - rect.top - rect.height / 2;
       var primary = dir === 'left' ? -dx : dir === 'right' ? dx : dir === 'up' ? -dy : dy;
       var secondary = dir === 'left' || dir === 'right' ? Math.abs(dy) : Math.abs(dx);
       // 优先同一行 / 列的控件，避免下方横跨两列的提交按钮抢走左右导航。
@@ -99,7 +101,7 @@
       if (primary > 8 && ((aligned && !bestAligned) || (aligned === bestAligned && distance < score))) {
         score = distance; best = i; bestAligned = aligned;
       }
-    });
+    }
     if (best >= 0) { setFocus(best); return true; }
     return false;
   }

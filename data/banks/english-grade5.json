@@ -1,0 +1,498 @@
+[
+  {
+    "type": "single",
+    "q": "“星期三”用英语怎么说？",
+    "a": [
+      "Thursday",
+      "Tuesday",
+      "Wednesday",
+      "Monday"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "Wednesday 星期三；Thursday 星期四。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“一月”用英语怎么说？",
+    "a": [
+      "March",
+      "January",
+      "July",
+      "June"
+    ],
+    "k": 1,
+    "difficulty": 2,
+    "tip": "January 一月；March 三月；June 六月；July 七月。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“科目”用英语怎么说？",
+    "a": [
+      "lesson",
+      "subject",
+      "class",
+      "student"
+    ],
+    "k": 1,
+    "difficulty": 2,
+    "tip": "subject 科目；lesson 课；class 班级、课；student 学生。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“最喜欢的”用英语怎么说？",
+    "a": [
+      "favourite",
+      "famous",
+      "funny",
+      "friendly"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "favourite（美式 favorite）最喜欢的；funny 有趣的；friendly 友好的；famous 著名的。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“画画”用英语怎么说？",
+    "a": [
+      "swim",
+      "draw",
+      "dance",
+      "sing"
+    ],
+    "k": 1,
+    "difficulty": 1,
+    "tip": "draw 画画；sing 唱歌；dance 跳舞；swim 游泳。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“骑自行车”用英语怎么说？",
+    "a": [
+      "drive a car",
+      "take a bus",
+      "ride a bike",
+      "go on foot"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "ride a bike 骑自行车；drive a car 开汽车；take a bus 坐公交车；go on foot 步行。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "My favourite subject ___ music.",
+    "a": [
+      "are",
+      "be",
+      "is",
+      "am"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "主语 My favourite subject 是单数，be 动词用 is。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "There ___ a book on the desk.",
+    "a": [
+      "am",
+      "have",
+      "are",
+      "is"
+    ],
+    "k": 3,
+    "difficulty": 1,
+    "tip": "There be 句型中 a book 是单数，用 is。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "There ___ two cats under the tree.",
+    "a": [
+      "is",
+      "are",
+      "has",
+      "am"
+    ],
+    "k": 1,
+    "difficulty": 2,
+    "tip": "two cats 是复数，There be 句型用 are。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "I can ___ the piano.",
+    "a": [
+      "play",
+      "playing",
+      "to play",
+      "plays"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "can 是情态动词，后面接动词原形 play。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "He ___ his homework every evening.",
+    "a": [
+      "do",
+      "did",
+      "doing",
+      "does"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "every evening 用一般现在时，主语 He 是第三人称单数，用 does。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "Look! They ___ in the park.",
+    "a": [
+      "ran",
+      "are running",
+      "runs",
+      "run"
+    ],
+    "k": 1,
+    "difficulty": 2,
+    "tip": "Look! 提示现在进行时，用 are running。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“What day is it today?” 是在问（ ）。",
+    "a": [
+      "今天几号",
+      "现在几点",
+      "天气怎么样",
+      "今天星期几"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "What day 问星期几；问日期用 What's the date。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“How do you go to school?” 最合适的回答是（ ）。",
+    "a": [
+      "It's Monday.",
+      "I like it.",
+      "I go to school on foot.",
+      "I'm fine."
+    ],
+    "k": 2,
+    "difficulty": 2,
+    "tip": "How do you go to school? 问怎么去上学，on foot 是步行。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“Her hobby is reading.” 的意思是（ ）。",
+    "a": [
+      "她正在读书。",
+      "她的爱好是阅读。",
+      "她的工作是老师。",
+      "她喜欢唱歌。"
+    ],
+    "k": 1,
+    "difficulty": 2,
+    "tip": "hobby 爱好，reading 阅读。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“I'm good at English.” 的意思是（ ）。",
+    "a": [
+      "我不喜欢英语。",
+      "我英语不好。",
+      "我在学英语。",
+      "我擅长英语。"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "be good at 擅长……",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“Which season do you like best?” 是在问（ ）。",
+    "a": [
+      "你最喜欢哪个季节",
+      "你最喜欢什么颜色",
+      "你最喜欢吃什么",
+      "你最喜欢哪个学科"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "season 季节，like best 最喜欢。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“There is a park near my home.” 的意思是（ ）。",
+    "a": [
+      "我家附近有一个公园。",
+      "我家附近没有公园。",
+      "公园离我家很远。",
+      "我家在公园里面。"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "near my home 在我家附近。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“Friday”是星期五。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "Friday 星期五。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“Sunday”是星期一。",
+    "k": 1,
+    "difficulty": 1,
+    "tip": "Sunday 是星期日，星期一 Monday。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“I can swim.” 的意思是“我会游泳”。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "can 会、能；swim 游泳。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“There are some books on the desk.” 中 are 用得正确。",
+    "k": 0,
+    "difficulty": 2,
+    "tip": "some books 是复数，用 are 正确。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "single",
+    "q": "请写出“星期二”的英文。",
+    "difficulty": 1,
+    "tip": "Tuesday 星期二。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语",
+    "a": [
+      "Thursday",
+      "Monday",
+      "Wednesday",
+      "Tuesday"
+    ],
+    "k": 3
+  },
+  {
+    "type": "single",
+    "q": "请写出“十二月”的英文。",
+    "difficulty": 2,
+    "tip": "December 十二月。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语",
+    "a": [
+      "October",
+      "January",
+      "November",
+      "December"
+    ],
+    "k": 3
+  },
+  {
+    "type": "single",
+    "q": "She ___ (have) a new bike. 用 have 的正确形式填空。",
+    "difficulty": 2,
+    "tip": "主语 She 是第三人称单数，have 变为 has。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语",
+    "a": [
+      "has",
+      "have",
+      "having",
+      "had"
+    ],
+    "k": 0
+  },
+  {
+    "type": "single",
+    "q": "“我擅长数学”用英语说：I'm good at ___.",
+    "difficulty": 2,
+    "tip": "math（英式 maths）数学。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语",
+    "a": [
+      "Chinese",
+      "math",
+      "science",
+      "English"
+    ],
+    "k": 1
+  },
+  {
+    "type": "single",
+    "q": "请写出“游泳”的英文。",
+    "difficulty": 1,
+    "tip": "swim 是动词“游泳”，swimming 是它的动名词形式。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语",
+    "a": [
+      "swim",
+      "walk",
+      "jump",
+      "run"
+    ],
+    "k": 0
+  },
+  {
+    "type": "single",
+    "q": "There ___ (be) many books in the bag. 填 is 还是 are？",
+    "difficulty": 1,
+    "tip": "many books 是复数，用 are。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语",
+    "a": [
+      "was",
+      "are",
+      "is",
+      "am"
+    ],
+    "k": 1
+  },
+  {
+    "type": "multiple",
+    "q": "下面哪些是学校科目？",
+    "a": [
+      "breakfast",
+      "music",
+      "Monday",
+      "math",
+      "English"
+    ],
+    "correctIndices": [
+      1,
+      3,
+      4
+    ],
+    "difficulty": 1,
+    "tip": "Monday 是星期一，breakfast 是早餐。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  },
+  {
+    "type": "multiple",
+    "q": "下面哪些句子表达“喜欢做某事”？",
+    "a": [
+      "They like reading books.",
+      "I am a student.",
+      "I like singing.",
+      "She likes dancing.",
+      "It is Monday."
+    ],
+    "correctIndices": [
+      0,
+      2,
+      3
+    ],
+    "difficulty": 2,
+    "tip": "like 后面接动词 ing 表示喜欢做某事；另外两句不表示喜好。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "五年级",
+    "bank": "五年级英语"
+  }
+]

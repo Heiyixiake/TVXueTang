@@ -1,0 +1,498 @@
+[
+  {
+    "type": "single",
+    "q": "“昨天”用英语怎么说？",
+    "a": [
+      "yesterday",
+      "tomorrow",
+      "now",
+      "today"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "yesterday 昨天；today 今天；tomorrow 明天；now 现在。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“明天”用英语怎么说？",
+    "a": [
+      "tonight",
+      "tomorrow",
+      "yesterday",
+      "today"
+    ],
+    "k": 1,
+    "difficulty": 1,
+    "tip": "tomorrow 明天。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“第一”用英语怎么说？",
+    "a": [
+      "once",
+      "second",
+      "one",
+      "first"
+    ],
+    "k": 3,
+    "difficulty": 1,
+    "tip": "first 第一；one 一；once 一次；second 第二。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“第二”用英语怎么说？",
+    "a": [
+      "fourth",
+      "second",
+      "two",
+      "third"
+    ],
+    "k": 1,
+    "difficulty": 1,
+    "tip": "second 第二；third 第三；fourth 第四。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“医生”用英语怎么说？",
+    "a": [
+      "doctor",
+      "driver",
+      "teacher",
+      "farmer"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "doctor 医生；driver 司机；farmer 农民。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“护士”用英语怎么说？",
+    "a": [
+      "nurse",
+      "doctor",
+      "worker",
+      "singer"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "nurse 护士；worker 工人；singer 歌手。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“经常”用英语怎么说？",
+    "a": [
+      "often",
+      "never",
+      "seldom",
+      "always"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "often 经常；never 从不；always 总是；seldom 很少。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“在……前面”用英语怎么说？",
+    "a": [
+      "behind",
+      "next to",
+      "between",
+      "in front of"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "in front of 在……前面；behind 在……后面；next to 紧挨着；between 在……之间。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“turn left” 的意思是（ ）。",
+    "a": [
+      "向左转",
+      "直走",
+      "向右转",
+      "停下来"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "turn left 向左转；turn right 向右转。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“go straight” 的意思是（ ）。",
+    "a": [
+      "向左转",
+      "直走",
+      "向右转",
+      "往回走"
+    ],
+    "k": 1,
+    "difficulty": 1,
+    "tip": "go straight 直走。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "I ___ to the zoo last Sunday.",
+    "a": [
+      "went",
+      "go",
+      "goes",
+      "going"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "last Sunday 是过去时间，用一般过去时，go 的过去式是 went。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "She ___ a film yesterday.",
+    "a": [
+      "sees",
+      "seeing",
+      "saw",
+      "see"
+    ],
+    "k": 2,
+    "difficulty": 2,
+    "tip": "yesterday 提示过去时，see 的过去式是 saw。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "We ___ going to have a picnic tomorrow.",
+    "a": [
+      "is",
+      "was",
+      "are",
+      "am"
+    ],
+    "k": 2,
+    "difficulty": 2,
+    "tip": "主语 We 用 are；be going to 表示打算、将要。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "He is ___ than his brother.",
+    "a": [
+      "taller",
+      "tall",
+      "more tall",
+      "tallest"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "than 提示用比较级，tall 的比较级是 taller。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "This is the ___ book of the three.（big）",
+    "a": [
+      "biggest",
+      "more big",
+      "big",
+      "bigger"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "三者比较用最高级，big 的最高级是 biggest（双写 g 加 est）。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“How can I get to the library?” 是在问（ ）。",
+    "a": [
+      "怎么去图书馆",
+      "你什么时候去图书馆",
+      "图书馆在哪里买书",
+      "你喜欢图书馆吗"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "How can I get to...? 问怎么去某地。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“What does your father do?” 是在问（ ）。",
+    "a": [
+      "你爸爸在哪里",
+      "你爸爸多大了",
+      "你爸爸喜欢什么",
+      "你爸爸做什么工作"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "What does ... do? 问职业。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“I'm going to be a teacher.” 的意思是（ ）。",
+    "a": [
+      "我打算成为一名老师。",
+      "我是一名老师。",
+      "我喜欢的老师。",
+      "我想见老师。"
+    ],
+    "k": 0,
+    "difficulty": 2,
+    "tip": "be going to be 打算成为……",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“last week” 表示“上周”。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "last week 上周。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“good” 的比较级是 “better”。",
+    "k": 0,
+    "difficulty": 2,
+    "tip": "good 的比较级是 better，最高级是 best。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“He didn't went to school.” 这句话是正确的。",
+    "k": 1,
+    "difficulty": 2,
+    "tip": "didn't 后面要用动词原形：He didn't go to school.",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“bus stop” 是“公交车站”的意思。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "bus stop 公交车站。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "single",
+    "q": "请写出“昨天”的英文。",
+    "difficulty": 1,
+    "tip": "yesterday 昨天。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语",
+    "a": [
+      "tomorrow",
+      "now",
+      "yesterday",
+      "today"
+    ],
+    "k": 2
+  },
+  {
+    "type": "single",
+    "q": "请写出“医生”的英文。",
+    "difficulty": 1,
+    "tip": "doctor 医生。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语",
+    "a": [
+      "doctor",
+      "driver",
+      "nurse",
+      "teacher"
+    ],
+    "k": 0
+  },
+  {
+    "type": "single",
+    "q": "I ___ (go) to the park yesterday. 用 go 的正确形式填空。",
+    "difficulty": 2,
+    "tip": "yesterday 提示一般过去时，go 的过去式是 went。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语",
+    "a": [
+      "goes",
+      "go",
+      "went",
+      "going"
+    ],
+    "k": 2
+  },
+  {
+    "type": "single",
+    "q": "He is ___ (tall) than me. 用 tall 的正确形式填空。",
+    "difficulty": 2,
+    "tip": "than 提示比较级，tall 加 er 变 taller。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语",
+    "a": [
+      "taller",
+      "short",
+      "tall",
+      "tallest"
+    ],
+    "k": 0
+  },
+  {
+    "type": "single",
+    "q": "请写出“第二”的英文。",
+    "difficulty": 1,
+    "tip": "second 第二。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语",
+    "a": [
+      "fourth",
+      "first",
+      "second",
+      "third"
+    ],
+    "k": 2
+  },
+  {
+    "type": "single",
+    "q": "请写出“医院”的英文。",
+    "difficulty": 1,
+    "tip": "hospital 医院。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语",
+    "a": [
+      "hospital",
+      "school",
+      "shop",
+      "park"
+    ],
+    "k": 0
+  },
+  {
+    "type": "multiple",
+    "q": "下面哪些单词是表示职业的？",
+    "a": [
+      "driver",
+      "hospital",
+      "yesterday",
+      "doctor",
+      "nurse"
+    ],
+    "correctIndices": [
+      0,
+      3,
+      4
+    ],
+    "difficulty": 1,
+    "tip": "hospital 是医院，yesterday 是昨天，都不是职业。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  },
+  {
+    "type": "multiple",
+    "q": "下面哪些句子是一般过去时？",
+    "a": [
+      "They played football last Sunday.",
+      "She watched TV yesterday.",
+      "I visited my grandparents last week.",
+      "He will come tomorrow.",
+      "I go to school every day."
+    ],
+    "correctIndices": [
+      0,
+      1,
+      2
+    ],
+    "difficulty": 2,
+    "tip": "visited、watched、played 都是动词过去式；I go to school every day 是一般现在时，He will come tomorrow 是一般将来时。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "六年级",
+    "bank": "六年级英语"
+  }
+]

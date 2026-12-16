@@ -1,0 +1,498 @@
+[
+  {
+    "type": "single",
+    "q": "“星期”用英语怎么说？",
+    "a": [
+      "year",
+      "month",
+      "day",
+      "week"
+    ],
+    "k": 3,
+    "difficulty": 1,
+    "tip": "week 星期、周；month 月；year 年。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“星期一”用英语怎么说？",
+    "a": [
+      "Monday",
+      "Friday",
+      "Sunday",
+      "Tuesday"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "星期一 Monday；星期日 Sunday；星期二 Tuesday；星期五 Friday。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“天气”用英语怎么说？",
+    "a": [
+      "week",
+      "water",
+      "winter",
+      "weather"
+    ],
+    "k": 3,
+    "difficulty": 1,
+    "tip": "weather 天气。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“下雨的”用英语怎么说？",
+    "a": [
+      "windy",
+      "sunny",
+      "rainy",
+      "snowy"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "rainy 下雨的；sunny 晴朗的；windy 有风的；snowy 下雪的。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“晴朗的”用英语怎么说？",
+    "a": [
+      "cloudy",
+      "rainy",
+      "sunny",
+      "snowy"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "sunny 晴朗的。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“T恤衫”用英语怎么说？",
+    "a": [
+      "T-shirt",
+      "dress",
+      "coat",
+      "shirt"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "T-shirt T 恤衫；shirt 衬衫；dress 连衣裙；coat 外套。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“鞋子”用英语怎么说？",
+    "a": [
+      "gloves",
+      "socks",
+      "hat",
+      "shoes"
+    ],
+    "k": 3,
+    "difficulty": 1,
+    "tip": "shoes 鞋子；socks 袜子；hat 帽子；gloves 手套。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“早餐”用英语怎么说？",
+    "a": [
+      "dinner",
+      "supper",
+      "breakfast",
+      "lunch"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "breakfast 早餐；lunch 午餐；dinner 晚餐；supper 晚餐。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“牛奶”用英语怎么说？",
+    "a": [
+      "milk",
+      "water",
+      "juice",
+      "tea"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "milk 牛奶；water 水；juice 果汁；tea 茶。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "The book is ___ the desk.（书在桌子上）",
+    "a": [
+      "on",
+      "behind",
+      "under",
+      "in"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "on 表示“在……上面”。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "The cat is ___ the box.（猫在盒子里）",
+    "a": [
+      "in",
+      "near",
+      "under",
+      "on"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "in 表示“在……里面”。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "The ball is ___ the chair.（球在椅子下面）",
+    "a": [
+      "behind",
+      "under",
+      "in",
+      "on"
+    ],
+    "k": 1,
+    "difficulty": 1,
+    "tip": "under 表示“在……下面”。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“It's time for lunch.” 的意思是（ ）。",
+    "a": [
+      "到睡觉的时间了。",
+      "到吃早饭的时间了。",
+      "该上学了。",
+      "到吃午饭的时间了。"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "lunch 是午饭，It's time for... 到……的时间了。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“What's the weather like today?” 是在问（ ）。",
+    "a": [
+      "今天星期几",
+      "现在几点",
+      "今天天气怎么样",
+      "你叫什么名字"
+    ],
+    "k": 2,
+    "difficulty": 2,
+    "tip": "What's the weather like? 问天气怎么样。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "Look! The children ___ football.",
+    "a": [
+      "plays",
+      "played",
+      "play",
+      "are playing"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "Look! 提示动作正在发生，用现在进行时 be + 动词 ing。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "She ___ to school by bike every day.",
+    "a": [
+      "went",
+      "go",
+      "going",
+      "goes"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "every day 表示经常性动作，用一般现在时；主语 She 是第三人称单数，用 goes。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“How much is it?” 是在问（ ）。",
+    "a": [
+      "在哪里",
+      "几点了",
+      "多少钱",
+      "多大了"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "How much 问价钱。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“I'd like some rice.” 的意思是（ ）。",
+    "a": [
+      "我想要一些水。",
+      "我有一些米饭。",
+      "我喜欢吃面条。",
+      "我想要一些米饭。"
+    ],
+    "k": 3,
+    "difficulty": 2,
+    "tip": "I'd like = I would like，我想要；rice 米饭。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“snowy”是“下雪的”意思。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "snowy 下雪的。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“Wednesday”是星期三。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "Wednesday 星期三。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“How many books do you have?” 是在问有多少本书。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "How many 问数量，books 书。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“She like apples.” 这句话是正确的。",
+    "k": 1,
+    "difficulty": 2,
+    "tip": "主语 She 是第三人称单数，应该用 likes：She likes apples.",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "single",
+    "q": "请写出“星期一”的英文。",
+    "difficulty": 1,
+    "tip": "Monday 星期一。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语",
+    "a": [
+      "Monday",
+      "Tuesday",
+      "Sunday",
+      "Friday"
+    ],
+    "k": 0
+  },
+  {
+    "type": "single",
+    "q": "请写出“天气”的英文。",
+    "difficulty": 1,
+    "tip": "weather 天气。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语",
+    "a": [
+      "weather",
+      "week",
+      "window",
+      "water"
+    ],
+    "k": 0
+  },
+  {
+    "type": "single",
+    "q": "He ___ (like) music. 用 like 的正确形式填空。",
+    "difficulty": 2,
+    "tip": "主语 He 是第三人称单数，动词加 s：likes。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语",
+    "a": [
+      "like",
+      "liking",
+      "likes",
+      "liked"
+    ],
+    "k": 2
+  },
+  {
+    "type": "single",
+    "q": "请写出“下雨的”的英文。",
+    "difficulty": 1,
+    "tip": "rainy 下雨的。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语",
+    "a": [
+      "rainy",
+      "sunny",
+      "cloudy",
+      "windy"
+    ],
+    "k": 0
+  },
+  {
+    "type": "single",
+    "q": "请写出“牛奶”的英文。",
+    "difficulty": 1,
+    "tip": "milk 牛奶。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语",
+    "a": [
+      "juice",
+      "milk",
+      "coffee",
+      "water"
+    ],
+    "k": 1
+  },
+  {
+    "type": "single",
+    "q": "请写出“早餐”的英文。",
+    "difficulty": 1,
+    "tip": "breakfast 早餐。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语",
+    "a": [
+      "dinner",
+      "breakfast",
+      "lunch",
+      "supper"
+    ],
+    "k": 1
+  },
+  {
+    "type": "multiple",
+    "q": "下面哪些单词表示天气？",
+    "a": [
+      "milk",
+      "Monday",
+      "rainy",
+      "sunny",
+      "windy"
+    ],
+    "correctIndices": [
+      2,
+      3,
+      4
+    ],
+    "difficulty": 1,
+    "tip": "Monday 是星期一，milk 是牛奶。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  },
+  {
+    "type": "multiple",
+    "q": "下面哪些句子用了现在进行时？",
+    "a": [
+      "I like apples.",
+      "He goes to school.",
+      "I am reading a book.",
+      "They are playing football.",
+      "She is singing."
+    ],
+    "correctIndices": [
+      2,
+      3,
+      4
+    ],
+    "difficulty": 2,
+    "tip": "现在进行时的结构是 be 动词 + 动词 ing；He goes to school 和 I like apples 是一般现在时。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "四年级",
+    "bank": "四年级英语"
+  }
+]

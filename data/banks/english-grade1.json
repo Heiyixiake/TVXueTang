@@ -1,0 +1,318 @@
+[
+  {
+    "type": "single",
+    "q": "“你好”用英语怎么说？",
+    "a": [
+      "sorry",
+      "thank you",
+      "goodbye",
+      "hello"
+    ],
+    "k": 3,
+    "difficulty": 1,
+    "tip": "hello 你好；goodbye 再见；thank you 谢谢；sorry 对不起。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“再见”用英语怎么说？",
+    "a": [
+      "hello",
+      "please",
+      "goodbye",
+      "thanks"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "goodbye 再见。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“苹果”用英语怎么说？",
+    "a": [
+      "banana",
+      "orange",
+      "apple",
+      "pear"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "apple 苹果；banana 香蕉；orange 橙子；pear 梨。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“猫”用英语怎么说？",
+    "a": [
+      "cat",
+      "pig",
+      "cow",
+      "dog"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "cat 猫；dog 狗；pig 猪；cow 奶牛。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“狗”用英语怎么说？",
+    "a": [
+      "fish",
+      "bird",
+      "dog",
+      "cat"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "dog 狗；cat 猫；bird 鸟；fish 鱼。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“红色”用英语怎么说？",
+    "a": [
+      "red",
+      "green",
+      "yellow",
+      "blue"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "red 红色；blue 蓝色；green 绿色；yellow 黄色。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“蓝色”用英语怎么说？",
+    "a": [
+      "blue",
+      "white",
+      "black",
+      "red"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "blue 蓝色；red 红色；black 黑色；white 白色。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "字母 A 后面的字母是（ ）。",
+    "a": [
+      "E",
+      "B",
+      "D",
+      "C"
+    ],
+    "k": 1,
+    "difficulty": 1,
+    "tip": "字母表顺序：A、B、C、D、E……",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "字母 Z 前面的字母是（ ）。",
+    "a": [
+      "X",
+      "Y",
+      "V",
+      "W"
+    ],
+    "k": 1,
+    "difficulty": 1,
+    "tip": "字母表最后几个：W、X、Y、Z，所以 Z 前面是 Y。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "数字 1 的英文是（ ）。",
+    "a": [
+      "three",
+      "two",
+      "ten",
+      "one"
+    ],
+    "k": 3,
+    "difficulty": 1,
+    "tip": "one 一；two 二；three 三；ten 十。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "数字 3 的英文是（ ）。",
+    "a": [
+      "three",
+      "five",
+      "two",
+      "four"
+    ],
+    "k": 0,
+    "difficulty": 1,
+    "tip": "three 三。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "“妈妈”用英语怎么说？",
+    "a": [
+      "brother",
+      "dad",
+      "mom",
+      "sister"
+    ],
+    "k": 2,
+    "difficulty": 1,
+    "tip": "mom（英式 mum）妈妈；dad 爸爸；sister 姐妹；brother 兄弟。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“book”的意思是“书”。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "book 书。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“pen”的意思是“铅笔”。",
+    "k": 1,
+    "difficulty": 1,
+    "tip": "pen 是钢笔，铅笔是 pencil。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "英语字母表一共有 26 个字母。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "英语字母表从 A 到 Z，一共 26 个字母。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "boolean",
+    "q": "“thank you”是“谢谢你”的意思。",
+    "k": 0,
+    "difficulty": 1,
+    "tip": "thank you 谢谢你。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语"
+  },
+  {
+    "type": "single",
+    "q": "请写出“爸爸”的英文。",
+    "difficulty": 1,
+    "tip": "dad 或 father 都可以表示爸爸。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语",
+    "a": [
+      "dad",
+      "sister",
+      "mum",
+      "brother"
+    ],
+    "k": 0
+  },
+  {
+    "type": "single",
+    "q": "请写出“书”的英文。",
+    "difficulty": 1,
+    "tip": "book 书。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语",
+    "a": [
+      "pen",
+      "ruler",
+      "book",
+      "bag"
+    ],
+    "k": 2
+  },
+  {
+    "type": "single",
+    "q": "请写出“谢谢”的英文。",
+    "difficulty": 1,
+    "tip": "thank you 或 thanks 都可以表示谢谢。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语",
+    "a": [
+      "sorry",
+      "thank you",
+      "goodbye",
+      "please"
+    ],
+    "k": 1
+  },
+  {
+    "type": "single",
+    "q": "数字 5 的英文是？",
+    "difficulty": 1,
+    "tip": "five 五。",
+    "language": "en-US",
+    "subject": "英语",
+    "level": "一年级",
+    "bank": "一年级英语",
+    "a": [
+      "four",
+      "nine",
+      "six",
+      "five"
+    ],
+    "k": 3
+  }
+]

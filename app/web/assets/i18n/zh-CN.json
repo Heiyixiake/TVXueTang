@@ -112,6 +112,7 @@
   "quiz.textInput": "文字输入",
   "quiz.handwriteInput": "手写作答",
   "quiz.listenUnsupported": "当前设备暂不支持朗读听力",
+  "quiz.playQuestionAudio": "▶ 播放题目音频",
   "quiz.listenPlay": "▶ 播放听力（还可播 {left} 次）",
   "quiz.listenDone": "听力已播放完",
   "quiz.listenExhausted": "这道题的听力已经播放完 {cap} 次",

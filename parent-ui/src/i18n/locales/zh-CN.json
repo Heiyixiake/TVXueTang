@@ -1838,5 +1838,15 @@
   "rules.appAccessBlacklistTitle": "禁止使用的应用",
   "rules.appAccessAllowlistTitle": "仅允许打开的应用",
   "rules.appAccessBlacklistHint": "即便孩子还有观看余额，打开列表中的应用也会被拦截。",
-  "rules.appAccessAllowlistHint": "除列表内应用、免计时白名单与系统桌面外，打开其它第三方应用一律拦截；列表为空时不拦截。"
+  "rules.appAccessAllowlistHint": "除列表内应用、免计时白名单与系统桌面外，打开其它第三方应用一律拦截；列表为空时不拦截。",
+  "bank.t379": "没有题目？让 AI 帮你出题",
+  "bank.t380": "复制下面的提示词，发给豆包 / ChatGPT / DeepSeek 等任意 AI，把生成的 JSON 结果粘贴到下方即可导入。整个过程不需要在本 APP 里配置任何接口。",
+  "bank.t381": "复制出题提示词",
+  "bank.t382": "提示词已复制，去豆包 / ChatGPT 粘贴发送即可",
+  "bank.t383": "手动复制提示词",
+  "bank.t384": "当前浏览器无法自动复制，请长按或全选框内文字手动复制。",
+  "bank.t385": "默认题库",
+  "rules.t138": "奖励时间机制",
+  "rules.t139": "选择孩子如何通过学习获得看电视的时间。修改后自动保存。",
+  "rules.t140": "请检查填写内容"
 }

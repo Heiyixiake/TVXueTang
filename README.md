@@ -94,6 +94,14 @@ update.json           应用内更新清单
 
 按时间倒序，记录已发布版本的界面 / 交互调整（完整交互层级仍见 [docs/interaction-flow.md](./docs/interaction-flow.md)）。
 
+### 2026-12-17
+
+- **答题与朗读标点按题目语言输出**：电视端学习脚本新增 `answerSeparator` / `speechSeparator`，`en-*` 英文题使用英文逗号与句号，中文题保持全角标点；修复英文题朗读仍混用中文标点的问题。
+- **播放题目音频按钮文案入 i18n**：`app-quiz.js` 中硬编码的按钮文字改为读取 `quiz.playQuestionAudio`。
+- **家长端导入提示词复制兼容局域网 HTTP**：改用 `copyText`（原生桥 → Clipboard API → `execCommand`），剪贴板不可用时弹出手动复制对话框；AI 出题卡片、规则页标题/副标题/提示与默认题库名全部走 `t()`（新增 `bank.t379`–`bank.t385`、`rules.t138`–`rules.t140`）。
+- **家长端设置页拆包懒加载**：`SettingsPage` 改为独立异步分包，分组元数据抽到轻量 `settings-sections.ts` 留在入口包；入口体积由 ~880 KB 降至 ~729 KB，设置页独立分包 ~89 KB。
+- **测试桩同步**：`feedback-flow.test.mjs` 补齐 `answerSeparator` / `speechSeparator` 模拟，`npm test` 全部通过。
+
 ### 2026-12-16
 
 - **家长端首页重排**：从原先「孩子切换＋提示条＋双 tab＋数据卡＋功能列表＋近 7 天记录」全部堆叠，改为「状态卡为焦点 →『常用管理』2 列卡片网格（奖励规则 / 弹窗提醒 / 权限修复 / 题库管理 / 学情报告 / 安全密码）→ 学情速览单行 → 暂停管控」。删除与学情页重复的「近 7 天记录」长列表。题库页工具栏精简为「新增 / 导入 / 题库市场 / 更多」。

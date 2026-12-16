@@ -10,6 +10,7 @@ import {Input} from '@/components/ui/input';
 import {Textarea} from '@/components/ui/textarea';
 import {Toolbar,ToolbarGroup} from '@/components/ui/toolbar';
 import {api} from '@/api';
+import {copyText} from '@/lib/clipboard';
 import {extractDocument,parseQuestionText} from '@/document-import';
 import {browserFileDropAvailable,singleFileDrop} from '@/file-drop';
 import {normalizeBank,parseBankJson} from '@/question-import';
@@ -66,6 +67,7 @@ export default function QuestionImportDialog({open,onOpenChange,meta,onImported}
  const [fileName,setFileName]=useState('');
  const [documentBusy,setDocumentBusy]=useState(false);
  const [parsedCount,setParsedCount]=useState<number|null>(null);
+ const [promptFallback,setPromptFallback]=useState('');
  const file=useRef<HTMLInputElement>(null);
  // 每次打开都从空白开始，避免上次粘的 JSON 被重复导入
  useEffect(()=>{if(open){setText('');setFileName('');setParsedCount(null);}},[open]);
@@ -121,11 +123,11 @@ export default function QuestionImportDialog({open,onOpenChange,meta,onImported}
     return toast.error(first?t('bank.t110', { p1: first.index, p2: first.reason }):t('bank.t259'));
    }
    pendingIssues.current=result.issues;
-   const bank=importBank.trim()||'默认题库',subject=importSubject.trim(),level=importLevel.trim();
+   const bank=importBank.trim()||t('bank.t385'),subject=importSubject.trim(),level=importLevel.trim();
    importing.mutate(result.items.map((q:any)=>({...q,bank:q.bank||bank,subject:q.subject||subject,level:q.level||level})));
   }catch(error:any){toast.error(error.message||t('bank.t260'));}
  }
- return <Dialog open={open} onOpenChange={next=>{if(!next&&busy)return;onOpenChange(next);}}>
+ return <><Dialog open={open} onOpenChange={next=>{if(!next&&busy)return;onOpenChange(next);}}>
   <DialogContent
     className="group/import grid max-h-[90dvh] w-[calc(100%-1.5rem)] grid-rows-[auto_minmax(0,1fr)_auto] gap-0 overflow-hidden p-0 sm:max-w-2xl"
    onInteractOutside={e=>{if(busy)e.preventDefault();}}
@@ -139,28 +141,22 @@ export default function QuestionImportDialog({open,onOpenChange,meta,onImported}
    <div className="min-h-0 overflow-y-auto px-5 py-4">
     {/* TV学堂：一键复制提示词，粘贴到豆包 / ChatGPT 等生成题目，再把结果粘回下方导入 */}
     <div className="mb-4 rounded-xl border border-primary/30 bg-primary/5 p-3">
-     <div className="mb-1 text-[13px] font-semibold">没有题目？让 AI 帮你出题</div>
-     <p className="mb-2 text-xs leading-relaxed text-muted-foreground">
-       复制下面的提示词，发给豆包 / ChatGPT / DeepSeek 等任意 AI，
-       把生成的 JSON 结果粘贴到下方即可导入。整个过程不需要在本 APP 里配置任何接口。
-     </p>
+     <div className="mb-1 text-[13px] font-semibold">{t('bank.t379')}</div>
+     <p className="mb-2 text-xs leading-relaxed text-muted-foreground">{t('bank.t380')}</p>
      <Button
       type="button"
       size="sm"
       variant="outline"
       onClick={async () => {
        const prompt = buildQuestionPrompt(importSubject, importLevel);
-       try {
-        await navigator.clipboard.writeText(prompt);
-        toast.success('提示词已复制，去豆包 / ChatGPT 粘贴发送即可');
-       } catch {
-        window.prompt('复制下面这段提示词，发给 AI 生成题目：', prompt);
-       }
+       const copied = await copyText(prompt);
+       if (copied === 'ok') toast.success(t('bank.t382'));
+       else setPromptFallback(prompt);
       }}
-     >复制出题提示词</Button>
+     >{t('bank.t381')}</Button>
     </div>
     <FieldGroup className="gap-4">
-     <Field label={t('bank.t263')}><Input value={importBank} onChange={e=>setImportBank(e.target.value)} placeholder="默认题库"/></Field>
+     <Field label={t('bank.t263')}><Input value={importBank} onChange={e=>setImportBank(e.target.value)} placeholder={t('bank.t385')}/></Field>
      <FieldGroup className="grid grid-cols-1 gap-4 sm:grid-cols-2">
       <Field label={t('bank.t264')}><Input list="bank-subjects" value={importSubject} onChange={e=>setImportSubject(e.target.value)} placeholder={t('bank.t206')}/></Field>
       <Field label={t('bank.t265')}><Input list="bank-levels" value={importLevel} onChange={e=>setImportLevel(e.target.value)} placeholder={t('bank.t207')}/></Field>
@@ -215,5 +211,18 @@ export default function QuestionImportDialog({open,onOpenChange,meta,onImported}
     </Button>
    </DialogFooter>
   </DialogContent>
- </Dialog>;
+ </Dialog>
+ <Dialog open={!!promptFallback} onOpenChange={o=>{if(!o)setPromptFallback('');}}>
+  <DialogContent className="sm:max-w-2xl">
+   <DialogHeader>
+    <DialogTitle>{t('bank.t383')}</DialogTitle>
+    <DialogDescription>{t('bank.t384')}</DialogDescription>
+   </DialogHeader>
+   <Textarea readOnly className="min-h-60 font-mono text-xs" value={promptFallback} onFocus={e=>e.currentTarget.select()}/>
+   <DialogFooter>
+    <Button onClick={()=>setPromptFallback('')}>{t('common.t001')}</Button>
+   </DialogFooter>
+  </DialogContent>
+ </Dialog>
+ </>;
 }

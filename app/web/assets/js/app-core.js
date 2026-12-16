@@ -171,6 +171,9 @@
   function isEnglishQuestion(item) {
     return /^en(?:-|$)/i.test(item && item.language || '');
   }
+  // 英文题用英文标点连读、英文逗号分隔答案；中文题保持全角标点
+  function answerSeparator(item) { return isEnglishQuestion(item) ? ', ' : '　'; }
+  function speechSeparator(item, clause) { return isEnglishQuestion(item) ? (clause ? '. ' : ', ') : (clause ? '。' : '，'); }
   function joinSpokenParts(parts, item) {
     var english = isEnglishQuestion(item);
     return parts.filter(Boolean).reduce(function (spoken, part) {
@@ -408,6 +411,7 @@
   app.listenKey = listenKey; app.listenCap = listenCap; app.listenLeft = listenLeft; app.refundListen = refundListen;
   app.webSpeak = webSpeak; app.playListen = playListen; app.refreshListenBtn = refreshListenBtn;
   app.formatOptionAnswer = formatOptionAnswer; app.isEnglishQuestion = isEnglishQuestion;
+  app.answerSeparator = answerSeparator; app.speechSeparator = speechSeparator;
   app.joinSpokenParts = joinSpokenParts; app.formatSpokenOption = formatSpokenOption; app.readText = readText;
   app.canUnlock = canUnlock; app.canUnlockSettings = canUnlockSettings; app.isSettingsLockActive = isSettingsLockActive;
   app.nativeCall = nativeCall; app.request = request; app.toast = toast; app.show = show;

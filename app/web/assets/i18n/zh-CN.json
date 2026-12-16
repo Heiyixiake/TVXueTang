@@ -231,6 +231,7 @@
   "pair.noCopyUrl": "暂无可复制的地址",
   "pair.copiedUrl": "已复制地址：{url}",
   "pair.copyFailed": "复制失败，请手动输入地址",
+  "pair.backupUrl": "备用地址（GitHub）：{url}",
   "practice.heading": "浏览器练习",
   "practice.initialStem": "点击下方「开始一组」开始练习",
   "practice.placeholderAnswer": "输入答案",
@@ -282,5 +283,6 @@
   "welcome.step2": "打开家长端，按提示用 ADB 连接电视并开启权限",
   "welcome.step3": "回到这台电视，点「直接开始学习」即可",
   "welcome.downloadUrl": "下载地址：{url}",
+  "welcome.backupUrl": "备用地址（GitHub）：{url}",
   "welcome.noQr": "暂时拿不到下载地址，请检查网络后重启应用"
 }

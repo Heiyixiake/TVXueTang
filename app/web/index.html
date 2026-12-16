@@ -51,6 +51,7 @@
           <li><b>3</b><span data-i18n="welcome.step3">回到这台电视，点「直接开始学习」即可</span></li>
         </ol>
         <p class="welcome-qr-url" id="welcomeQrUrl"></p>
+        <p class="welcome-qr-backup" id="welcomeQrBackup"></p>
       </div>
     </div>
   </section>
@@ -117,7 +118,7 @@
         </div>
         <ol class="pair-steps">
           <li><b>1</b><span data-i18n="pair.step1">手机连接与这台设备相同的 WiFi</span></li>
-          <li><b>2</b><span id="pairStep2" data-i18n="pair.step2">用相机扫描右侧二维码，或在浏览器打开</span><br><a class="pair-url" id="pairUrl" href="/admin/"></a></li>
+          <li><b>2</b><span id="pairStep2" data-i18n="pair.step2">用相机扫描右侧二维码，或在浏览器打开</span><br><a class="pair-url" id="pairUrl" href="/admin/"></a><br><span class="pair-backup-url" id="pairBackupUrl"></span></li>
           <li><b>3</b><span id="pairStep3" data-i18n="pair.step3">输入管理密码，即可设置规则、题库与批改</span></li>
         </ol>
         <div class="lock-actions"><button class="btn btn-primary focusable" id="pairOpenLocal" data-action="open-local-admin" data-i18n="pair.openLocal">本机打开管理面板</button><button class="btn btn-ghost focusable" id="pairCopyUrl" data-action="copy-pair-url" data-i18n="pair.copyUrl">复制地址</button><button class="btn btn-ghost focusable" data-action="pair-qr-mode" data-mode="apk" id="pairDownloadParent" data-i18n="pair.downloadParent">下载家长端 App</button><button class="btn btn-ghost focusable" data-action="open-welcome" data-i18n="pair.openWelcome">重看新手引导</button><button class="btn btn-ghost focusable" data-action="quiz" data-i18n="common.backQuiz">返回答题</button><button class="btn btn-ghost focusable" data-action="permissions" data-i18n="pair.permissions">权限设置</button><button class="btn btn-ghost focusable" data-action="password" data-i18n="pair.password">修改密码</button></div>

@@ -531,6 +531,8 @@ body.on-welcome #stage > .screen.active { width: 100%; -webkit-align-items: cent
 .welcome-steps li b { position: absolute; left: 0; top: 0; width: 3.2rem; height: 3.2rem; line-height: 3.2rem; border-radius: 50%; text-align: center; font-size: 1.6rem; font-weight: 700; background: #EFEFEF; color: #333333; }
 .welcome-qr-url { margin: 1.4rem 0 0; font-size: 1.2rem; line-height: 1.4; color: #8A8A8A; word-break: break-all; }
 .welcome-qr-url:empty { display: none; }
+.welcome-qr-backup { margin: .6rem 0 0; font-size: 1.05rem; line-height: 1.4; color: #A5A5A5; word-break: break-all; }
+.welcome-qr-backup:empty { display: none; }
 html.tv-device[data-mode="light"] .welcome-title { color: #1E1E1E; }
 html.tv-device[data-mode="light"] .welcome-sub { color: #4A4A4A; }
 html.tv-device[data-mode="light"] .welcome-eyebrow, html.tv-device[data-mode="light"] .welcome-note { color: #7A7A7A; }

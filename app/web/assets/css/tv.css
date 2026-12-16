@@ -591,6 +591,8 @@ html.tv-device .lock-note { font-size: 1.9rem; color: #6E6E6E; margin-top: 3.4re
 .pair-steps li { position: relative; padding-left: 7rem; margin-bottom: 3rem; font-size: 2.6rem; line-height: 1.5; color: #CFCFCF; min-height: 4.6rem; }
 .pair-steps li b { position: absolute; left: 0; top: -.2rem; width: 4.6rem; height: 4.6rem; line-height: 4.6rem; border-radius: 50%; text-align: center; font-size: 2.2rem; background: rgba(255,255,255,.1); background: #2E2E2E; color: #E8E8E8; }
 .pair-url { display: inline-block; margin-top: 1rem; padding: .8rem 1.6rem; border-radius: 1rem; background: #222222; color: #E8E8E8; font-weight: 600; font-size: 2.4rem; letter-spacing: .01em; text-decoration: none; word-break: break-all; }
+.pair-backup-url { display: inline-block; margin-top: .6rem; font-size: 1.3rem; line-height: 1.4; color: #9A9A9A; word-break: break-all; }
+html:not(.tv-device) .pair-backup-url { font-size: 12px; color: var(--m-text-2); }
 .pair-wrap .lock-actions { -webkit-justify-content: flex-start; justify-content: flex-start; }
 .pair-qr-col { -webkit-flex-shrink: 0; flex-shrink: 0; }
 /* 二维码用途切换（家长端下载 / 网页管理） */

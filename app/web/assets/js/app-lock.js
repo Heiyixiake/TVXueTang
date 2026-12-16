@@ -114,6 +114,13 @@
       urlEl.textContent = url;
       if (urlEl.tagName === 'A') urlEl.setAttribute('href', url || '/admin/');
     }
+    // 备用地址仅在下载模式显示（Gitee 不可用时可用 GitHub 手动下载）
+    var backupEl = $('pairBackupUrl');
+    if (backupEl) {
+      var backup = isApk ? (app.nativeCall('parentApkUrlBackup') || '') : '';
+      backupEl.textContent = backup ? T('pair.backupUrl', { url: backup }) : '';
+      backupEl.style.display = backup ? '' : 'none';
+    }
     var caption = $('pairQrCaption');
     if (caption) caption.textContent = isApk ? (apkUrl ? T('pair.qrApkCaption') : T('pair.noApkUrl')) : (adminUrl ? T('pair.qrAdminCaption') : T('pair.noWifi'));
 

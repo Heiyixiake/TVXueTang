@@ -12,6 +12,8 @@
     if (!box) return;
     var url = app.nativeCall('parentApkUrl') || '';
     if ($('welcomeQrUrl')) $('welcomeQrUrl').textContent = url ? T('welcome.downloadUrl', { url: url }) : '';
+    var backup = app.nativeCall('parentApkUrlBackup') || '';
+    if ($('welcomeQrBackup')) $('welcomeQrBackup').textContent = backup ? T('welcome.backupUrl', { url: backup }) : '';
     if (!url) { box.textContent = T('welcome.noQr'); return; }
     try {
       var qr = window.qrcode(0, 'M');

@@ -39,9 +39,13 @@ open class DeviceBridge(protected val activity: Activity, private val connection
         activity.runOnUiThread { activity.startActivity(Intent(activity, OnboardingActivity::class.java)) }
     }
 
-    /** 家长端 APK 固定下载直链（由本仓库固定 tag 的 Release 提供），欢迎页与管理页共用 */
+    /** 家长端 APK 主下载直链（Gitee 国内源），欢迎页与管理页共用 */
     @JavascriptInterface
     fun parentApkUrl(): String = AppLinks.PARENT_APK_URL
+
+    /** 家长端 APK 备用下载直链（GitHub），Gitee 不可用时手动下载 */
+    @JavascriptInterface
+    fun parentApkUrlBackup(): String = AppLinks.PARENT_APK_URL_GITHUB
 
     /** 管理页：重新打开首启引导页（查看家长端下载二维码 / 权限引导） */
     @JavascriptInterface

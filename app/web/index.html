@@ -111,14 +111,21 @@
       <div class="pair-copy">
         <p class="pair-eyebrow" data-i18n="pair.eyebrow">家长管理</p>
         <h1 class="pair-title" data-i18n="pair.title">用手机管理这台设备</h1>
+        <div class="qr-mode-switch" id="pairQrSwitch">
+          <button class="qr-mode-btn focusable active" id="pairModeApk" data-action="pair-qr-mode" data-mode="apk" data-i18n="pair.qrModeApk">家长端下载</button>
+          <button class="qr-mode-btn focusable" id="pairModeAdmin" data-action="pair-qr-mode" data-mode="admin" data-i18n="pair.qrModeAdmin">网页管理</button>
+        </div>
         <ol class="pair-steps">
           <li><b>1</b><span data-i18n="pair.step1">手机连接与这台设备相同的 WiFi</span></li>
-          <li><b>2</b><span data-i18n="pair.step2">用相机扫描二维码，或在浏览器打开</span><br><a class="pair-url" id="pairUrl" href="/admin/"></a></li>
-          <li><b>3</b><span data-i18n="pair.step3">输入管理密码，即可设置规则、题库与批改</span></li>
+          <li><b>2</b><span id="pairStep2" data-i18n="pair.step2">用相机扫描右侧二维码，或在浏览器打开</span><br><a class="pair-url" id="pairUrl" href="/admin/"></a></li>
+          <li><b>3</b><span id="pairStep3" data-i18n="pair.step3">输入管理密码，即可设置规则、题库与批改</span></li>
         </ol>
-        <div class="lock-actions"><button class="btn btn-primary focusable" id="pairOpenLocal" data-action="open-local-admin" data-i18n="pair.openLocal">本机打开管理面板</button><button class="btn btn-ghost focusable" id="pairCopyUrl" data-action="copy-pair-url" data-i18n="pair.copyUrl">复制地址</button><button class="btn btn-ghost focusable" data-action="quiz" data-i18n="common.backQuiz">返回答题</button><button class="btn btn-ghost focusable" data-action="permissions" data-i18n="pair.permissions">权限设置</button><button class="btn btn-ghost focusable" data-action="password" data-i18n="pair.password">修改密码</button></div>
+        <div class="lock-actions"><button class="btn btn-primary focusable" id="pairOpenLocal" data-action="open-local-admin" data-i18n="pair.openLocal">本机打开管理面板</button><button class="btn btn-ghost focusable" id="pairCopyUrl" data-action="copy-pair-url" data-i18n="pair.copyUrl">复制地址</button><button class="btn btn-ghost focusable" data-action="pair-qr-mode" data-mode="apk" id="pairDownloadParent" data-i18n="pair.downloadParent">下载家长端 App</button><button class="btn btn-ghost focusable" data-action="open-welcome" data-i18n="pair.openWelcome">重看新手引导</button><button class="btn btn-ghost focusable" data-action="quiz" data-i18n="common.backQuiz">返回答题</button><button class="btn btn-ghost focusable" data-action="permissions" data-i18n="pair.permissions">权限设置</button><button class="btn btn-ghost focusable" data-action="password" data-i18n="pair.password">修改密码</button></div>
       </div>
-      <div class="qr-box" id="pairQr"></div>
+      <div class="pair-qr-col">
+        <div class="qr-box" id="pairQr"></div>
+        <p class="qr-caption" id="pairQrCaption"></p>
+      </div>
     </div>
   </section>
 </main>

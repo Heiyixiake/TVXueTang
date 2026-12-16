@@ -592,6 +592,13 @@ html.tv-device .lock-note { font-size: 1.9rem; color: #6E6E6E; margin-top: 3.4re
 .pair-steps li b { position: absolute; left: 0; top: -.2rem; width: 4.6rem; height: 4.6rem; line-height: 4.6rem; border-radius: 50%; text-align: center; font-size: 2.2rem; background: rgba(255,255,255,.1); background: #2E2E2E; color: #E8E8E8; }
 .pair-url { display: inline-block; margin-top: 1rem; padding: .8rem 1.6rem; border-radius: 1rem; background: #222222; color: #E8E8E8; font-weight: 600; font-size: 2.4rem; letter-spacing: .01em; text-decoration: none; word-break: break-all; }
 .pair-wrap .lock-actions { -webkit-justify-content: flex-start; justify-content: flex-start; }
+.pair-qr-col { -webkit-flex-shrink: 0; flex-shrink: 0; }
+/* 二维码用途切换（家长端下载 / 网页管理） */
+.qr-mode-switch { display: -webkit-inline-flex; display: inline-flex; margin: 0 0 3rem; border-radius: 1.2rem; overflow: hidden; border: .2rem solid #3A3A42; }
+.qr-mode-btn { border: 0 !important; border-radius: 0 !important; margin: 0 !important; padding: 1.4rem 3rem !important; font-size: 2.4rem !important; font-weight: 600 !important; background: #222 !important; color: #BEBEBE !important; -webkit-box-shadow: none !important; box-shadow: none !important; -webkit-transform: none !important; transform: none !important; }
+.qr-mode-btn + .qr-mode-btn { border-left: .2rem solid #3A3A42 !important; }
+.qr-mode-btn.active { background: #FFB020 !important; color: #14100A !important; }
+.qr-caption { margin: 2.4rem 0 0; text-align: center; font-size: 2.2rem; line-height: 1.5; color: #CFCFCF; max-width: 42rem; }
 html.tv-device .qr-box { width: 42rem; height: 42rem; padding: 3rem; border-radius: 3.2rem; background: #FFFFFF; margin: 0; -webkit-flex-shrink: 0; flex-shrink: 0; -webkit-box-shadow: 0 3rem 8rem rgba(0,0,0,.5); box-shadow: 0 3rem 8rem rgba(0,0,0,.5); }
 html.tv-device .qr-box img, html.tv-device .qr-box canvas { width: 36rem; height: 36rem; }
 @media (max-width: 720px), (orientation: portrait) {
@@ -604,6 +611,8 @@ html.tv-device .qr-box img, html.tv-device .qr-box canvas { width: 36rem; height
   html.tv-device .pair-url { display: block; word-break: break-all; font-size: 2.2rem; }
   html.tv-device .pair-wrap .qr-box { width: 32rem; height: 32rem; padding: 2.2rem; border-radius: 2.4rem; margin: 3.2rem auto 0; }
   html.tv-device .pair-wrap .qr-box img, html.tv-device .pair-wrap .qr-box canvas { width: 27.6rem; height: 27.6rem; }
+  html.tv-device .pair-qr-col { width: 100%; display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; -webkit-align-items: center; align-items: center; }
+  html.tv-device .qr-caption { margin-top: 1.8rem; font-size: 2rem; }
   html.tv-device #screen-pair .lock-actions { -webkit-flex-wrap: wrap; flex-wrap: wrap; }
   html.tv-device #screen-pair .lock-actions .btn { padding: 1.5rem 2.4rem; white-space: nowrap; }
 }
@@ -616,6 +625,12 @@ html:not(.tv-device) .pair-steps li { font-size: 15px; padding-left: 40px; margi
 html:not(.tv-device) .pair-steps li b { width: 28px; height: 28px; line-height: 28px; font-size: 13px; background: #eef1eb; color: #4b5650; }
 html:not(.tv-device) .pair-url { font-size: 14px; background: #eef1eb; color: #26312b; padding: 6px 12px; text-decoration: underline; cursor: pointer; }
 html:not(.tv-device) .pair-wrap .qr-box { margin: 0 auto 24px; }
+html:not(.tv-device) .pair-qr-col { width: 100%; }
+html:not(.tv-device) .qr-mode-switch { margin: 0 auto 20px; border-color: #d9ded7; border-radius: 10px; }
+html:not(.tv-device) .qr-mode-btn { padding: 10px 20px !important; font-size: 14px !important; background: #f1f3ee !important; color: #6b7768 !important; }
+html:not(.tv-device) .qr-mode-btn + .qr-mode-btn { border-left-color: #d9ded7 !important; }
+html:not(.tv-device) .qr-mode-btn.active { background: #edaa5a !important; color: #fff !important; }
+html:not(.tv-device) .qr-caption { margin-top: 14px; font-size: 13px; color: #879385; }
 html:not(.tv-device) .pair-wrap .lock-actions { -webkit-justify-content: center; justify-content: center; }
 body.on-pair .pill { display: none; }
 

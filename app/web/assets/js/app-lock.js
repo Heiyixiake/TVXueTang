@@ -88,6 +88,52 @@
     $('lockActions').appendChild(button);
   }
 
+  // 管理页二维码有两种用途：默认「家长端 App 下载」（GitHub Release 直链），可切到「网页管理面板」（局域网地址）。
+  // 下载直链由原生 AppLinks.PARENT_APK_URL 提供，与首启欢迎页完全一致，改一处即可。
+  function renderPairQr(mode) {
+    mode = mode || state.pairQrMode || 'apk';
+    state.pairQrMode = mode;
+    var isApk = mode === 'apk';
+    var apkUrl = app.nativeCall('parentApkUrl') || '';
+    var adminUrl = state.pairUrl || state.pairLocalUrl || '';
+    var url = isApk ? apkUrl : adminUrl;
+
+    // tab 高亮
+    var btnApk = $('pairModeApk'), btnAdmin = $('pairModeAdmin');
+    if (btnApk) btnApk.className = 'qr-mode-btn focusable' + (isApk ? ' active' : '');
+    if (btnAdmin) btnAdmin.className = 'qr-mode-btn focusable' + (isApk ? '' : ' active');
+
+    // 步骤文案随模式切换
+    var step2 = $('pairStep2'), step3 = $('pairStep3');
+    if (step2) step2.textContent = T(isApk ? 'pair.step2Apk' : 'pair.step2');
+    if (step3) step3.textContent = T(isApk ? 'pair.step3Apk' : 'pair.step3');
+
+    // 地址链接：APK 模式显示下载直链，网页模式显示局域网管理地址
+    var urlEl = $('pairUrl');
+    if (urlEl) {
+      urlEl.textContent = url;
+      if (urlEl.tagName === 'A') urlEl.setAttribute('href', url || '/admin/');
+    }
+    var caption = $('pairQrCaption');
+    if (caption) caption.textContent = isApk ? (apkUrl ? T('pair.qrApkCaption') : T('pair.noApkUrl')) : (adminUrl ? T('pair.qrAdminCaption') : T('pair.noWifi'));
+
+    var box = $('pairQr');
+    if (!url) {
+      box.textContent = isApk ? T('pair.noApkUrl') : T('pair.noWifi');
+    } else {
+      try { var qr = window.qrcode(0, 'M'); qr.addData(url); qr.make(); box.innerHTML = qr.createImgTag(8, 8); }
+      catch (e) { box.textContent = url; }
+    }
+    // 复制按钮跟随当前模式
+    state.pairCopyTarget = url;
+  }
+
+  function switchPairQr(mode) {
+    renderPairQr(mode);
+    // 切到网页模式时「下载家长端」快捷按钮才需要凸显；两种模式都保留入口，遥控器切换后回到默认焦点
+    app.focusDefault();
+  }
+
   function pair() {
     var raw = app.nativeCall('lanInfo'), info;
     try { info = JSON.parse(raw); } catch (e) {}
@@ -99,16 +145,7 @@
     var displayUrl = lanUrl || localUrl;
     state.pairUrl = displayUrl;
     state.pairLocalUrl = localUrl;
-    var urlEl = $('pairUrl');
-    if (urlEl) {
-      urlEl.textContent = displayUrl;
-      if (urlEl.tagName === 'A') urlEl.setAttribute('href', localUrl);
-    }
-    if (!lanUrl) {
-      $('pairQr').textContent = T('pair.noWifi');
-    } else {
-      var qr = window.qrcode(0, 'M'); qr.addData(lanUrl); qr.make(); $('pairQr').innerHTML = qr.createImgTag(8, 8);
-    }
+    renderPairQr(state.pairQrMode || 'apk');
     // 电视端不少机型 WebView 较旧（如 Chromium 83），无法正确渲染 React 管理面板；电视上只保留扫码引导
     var openLocal = $('pairOpenLocal');
     if (openLocal && app.isTv && app.isTv()) openLocal.style.display = 'none';
@@ -122,7 +159,7 @@
   }
 
   function copyPairUrl() {
-    var copyTarget = state.pairUrl || state.pairLocalUrl || '';
+    var copyTarget = state.pairCopyTarget || state.pairUrl || state.pairLocalUrl || '';
     if (!copyTarget) { app.toast(T('pair.noCopyUrl')); return; }
     var copied = app.nativeCall('copyText', [copyTarget]);
     if (copied === true) app.toast(T('pair.copiedUrl', { url: copyTarget }));
@@ -197,6 +234,7 @@
   app.appendUnlockButton = appendUnlockButton;
   app.pair = pair;
   app.openLocalAdmin = openLocalAdmin;
+  app.switchPairQr = switchPairQr;
   app.copyPairUrl = copyPairUrl;
   app.requestParentUnlock = requestParentUnlock;
   app.requestSettingsUnlock = requestSettingsUnlock;

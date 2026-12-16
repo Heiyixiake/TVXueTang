@@ -39,9 +39,17 @@ open class DeviceBridge(protected val activity: Activity, private val connection
         activity.runOnUiThread { activity.startActivity(Intent(activity, OnboardingActivity::class.java)) }
     }
 
-    /** 首启引导页：家长端 APK 固定下载直链（由本仓库固定 tag 的 Release 提供） */
+    /** 家长端 APK 固定下载直链（由本仓库固定 tag 的 Release 提供），欢迎页与管理页共用 */
     @JavascriptInterface
     fun parentApkUrl(): String = AppLinks.PARENT_APK_URL
+
+    /** 管理页：重新打开首启引导页（查看家长端下载二维码 / 权限引导） */
+    @JavascriptInterface
+    fun openWelcome() {
+        activity.runOnUiThread {
+            activity.startActivity(Intent(activity, WelcomeActivity::class.java))
+        }
+    }
 
     /** 首启引导页：打开过二维码页就记为「看过引导」，之后启动直接进主界面 */
     @JavascriptInterface

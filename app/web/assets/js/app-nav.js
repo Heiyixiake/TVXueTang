@@ -142,6 +142,8 @@
     if (action === 'parent-unlock') app.requestParentUnlock();
     if (action === 'settings-unlock') app.requestSettingsUnlock();
     if (action === 'open-local-admin') { app.openLocalAdmin(); return; }
+    if (action === 'pair-qr-mode') { app.switchPairQr(el.getAttribute('data-mode')); return; }
+    if (action === 'open-welcome') { app.nativeCall('openWelcome'); return; }
     if (action === 'welcome-start') { app.welcomeStartStudy(); return; }
     if (action === 'welcome-permissions') { app.welcomeOpenPermissions(); return; }
     if (action === 'welcome-exit') { app.welcomeExit(); return; }

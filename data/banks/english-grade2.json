@@ -1,318 +1,311 @@
-[
-  {
-    "type": "single",
-    "q": "“香蕉”用英语怎么说？",
-    "a": [
-      "banana",
-      "apple",
-      "orange",
-      "grape"
-    ],
-    "k": 0,
-    "difficulty": 1,
-    "tip": "banana 香蕉；grape 葡萄。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“橙色”用英语怎么说？",
-    "a": [
-      "orange",
-      "red",
-      "green",
-      "yellow"
-    ],
-    "k": 0,
-    "difficulty": 1,
-    "tip": "orange 橙色，也可以表示橙子。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“绿色”用英语怎么说？",
-    "a": [
-      "blue",
-      "black",
-      "white",
-      "green"
-    ],
-    "k": 3,
-    "difficulty": 1,
-    "tip": "green 绿色。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“兔子”用英语怎么说？",
-    "a": [
-      "tiger",
-      "monkey",
-      "rabbit",
-      "panda"
-    ],
-    "k": 2,
-    "difficulty": 1,
-    "tip": "rabbit 兔子；tiger 老虎；monkey 猴子；panda 熊猫。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“老虎”用英语怎么说？",
-    "a": [
-      "tiger",
-      "rabbit",
-      "bear",
-      "lion"
-    ],
-    "k": 0,
-    "difficulty": 1,
-    "tip": "tiger 老虎；lion 狮子；bear 熊；rabbit 兔子。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "数字 12 的英文是（ ）。",
-    "a": [
-      "twelve",
-      "eleven",
-      "two",
-      "twenty"
-    ],
-    "k": 0,
-    "difficulty": 1,
-    "tip": "twelve 十二；eleven 十一；twenty 二十。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "数字 20 的英文是（ ）。",
-    "a": [
-      "twenty",
-      "two",
-      "twelve",
-      "ten"
-    ],
-    "k": 0,
-    "difficulty": 1,
-    "tip": "twenty 二十。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“姐姐/妹妹”用英语怎么说？",
-    "a": [
-      "father",
-      "brother",
-      "sister",
-      "mother"
-    ],
-    "k": 2,
-    "difficulty": 1,
-    "tip": "sister 姐妹；brother 兄弟；mother 妈妈；father 爸爸。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“老师”用英语怎么说？",
-    "a": [
-      "driver",
-      "student",
-      "doctor",
-      "teacher"
-    ],
-    "k": 3,
-    "difficulty": 1,
-    "tip": "teacher 老师；student 学生；doctor 医生；driver 司机。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“学校”用英语怎么说？",
-    "a": [
-      "class",
-      "home",
-      "school",
-      "book"
-    ],
-    "k": 2,
-    "difficulty": 1,
-    "tip": "school 学校。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“眼睛”用英语怎么说？",
-    "a": [
-      "nose",
-      "mouth",
-      "eye",
-      "ear"
-    ],
-    "k": 2,
-    "difficulty": 1,
-    "tip": "eye 眼睛；ear 耳朵；nose 鼻子；mouth 嘴巴。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“嘴巴”用英语怎么说？",
-    "a": [
-      "nose",
-      "hand",
-      "eye",
-      "mouth"
-    ],
-    "k": 3,
-    "difficulty": 1,
-    "tip": "mouth 嘴巴。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "“panda”的意思是“熊猫”。",
-    "k": 0,
-    "difficulty": 1,
-    "tip": "panda 熊猫。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "“elephant”的意思是“大象”。",
-    "k": 0,
-    "difficulty": 1,
-    "tip": "elephant 大象。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "“good morning”是“下午好”的意思。",
-    "k": 1,
-    "difficulty": 1,
-    "tip": "good morning 是早上好；下午好是 good afternoon。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "“hand”的意思是“手”。",
-    "k": 0,
-    "difficulty": 1,
-    "tip": "hand 手。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语"
-  },
-  {
-    "type": "single",
-    "q": "请写出“水”的英文。",
-    "difficulty": 1,
-    "tip": "water 水。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语",
-    "a": [
-      "water",
-      "milk",
-      "juice",
-      "tea"
-    ],
-    "k": 0
-  },
-  {
-    "type": "single",
-    "q": "请写出“鱼”的英文。",
-    "difficulty": 1,
-    "tip": "fish 鱼。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语",
-    "a": [
-      "fish",
-      "bird",
-      "dog",
-      "cat"
-    ],
-    "k": 0
-  },
-  {
-    "type": "single",
-    "q": "数字 7 的英文是？",
-    "difficulty": 1,
-    "tip": "seven 七。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语",
-    "a": [
-      "ten",
-      "eight",
-      "seven",
-      "six"
-    ],
-    "k": 2
-  },
-  {
-    "type": "single",
-    "q": "请写出“朋友”的英文。",
-    "difficulty": 1,
-    "tip": "friend 朋友。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "二年级",
-    "bank": "二年级英语",
-    "a": [
-      "teacher",
-      "student",
-      "family",
-      "friend"
-    ],
-    "k": 3
-  }
-]
+{
+  "name": "二年级英语",
+  "version": 2,
+  "author": "LearnOnTV",
+  "license": "CC BY 4.0",
+  "description": "常见单词、数字、家庭成员、身体与简单日常用语。",
+  "subject": "英语",
+  "level": "二年级",
+  "items": [
+    {
+      "type": "single",
+      "q": "“香蕉”用英语怎么说？",
+      "a": [
+        "banana",
+        "apple",
+        "orange",
+        "grape"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "banana 香蕉；grape 葡萄。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“橙色”用英语怎么说？",
+      "a": [
+        "orange",
+        "red",
+        "green",
+        "yellow"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "orange 橙色，也可以表示橙子。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“绿色”用英语怎么说？",
+      "a": [
+        "blue",
+        "black",
+        "white",
+        "green"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "green 绿色。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“兔子”用英语怎么说？",
+      "a": [
+        "tiger",
+        "monkey",
+        "rabbit",
+        "panda"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "rabbit 兔子；tiger 老虎；monkey 猴子；panda 熊猫。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“老虎”用英语怎么说？",
+      "a": [
+        "tiger",
+        "rabbit",
+        "bear",
+        "lion"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "tiger 老虎；lion 狮子；bear 熊；rabbit 兔子。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "数字 12 的英文是（ ）。",
+      "a": [
+        "twelve",
+        "eleven",
+        "two",
+        "twenty"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "twelve 十二；eleven 十一；twenty 二十。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "数字 20 的英文是（ ）。",
+      "a": [
+        "twenty",
+        "two",
+        "twelve",
+        "ten"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "twenty 二十。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“姐姐/妹妹”用英语怎么说？",
+      "a": [
+        "father",
+        "brother",
+        "sister",
+        "mother"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "sister 姐妹；brother 兄弟；mother 妈妈；father 爸爸。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“老师”用英语怎么说？",
+      "a": [
+        "driver",
+        "student",
+        "doctor",
+        "teacher"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "teacher 老师；student 学生；doctor 医生；driver 司机。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“学校”用英语怎么说？",
+      "a": [
+        "class",
+        "home",
+        "school",
+        "book"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "school 学校。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“眼睛”用英语怎么说？",
+      "a": [
+        "nose",
+        "mouth",
+        "eye",
+        "ear"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "eye 眼睛；ear 耳朵；nose 鼻子；mouth 嘴巴。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“嘴巴”用英语怎么说？",
+      "a": [
+        "nose",
+        "hand",
+        "eye",
+        "mouth"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "mouth 嘴巴。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“panda”的意思是“熊猫”。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "panda 熊猫。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“elephant”的意思是“大象”。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "elephant 大象。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“good morning”是“下午好”的意思。",
+      "k": 1,
+      "difficulty": 1,
+      "tip": "good morning 是早上好；下午好是 good afternoon。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“hand”的意思是“手”。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "hand 手。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "text",
+      "q": "请写出“水”的英文。",
+      "answers": [
+        "water"
+      ],
+      "difficulty": 1,
+      "tip": "water 水。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "text",
+      "q": "请写出“鱼”的英文。",
+      "answers": [
+        "fish"
+      ],
+      "difficulty": 1,
+      "tip": "fish 鱼。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "text",
+      "q": "数字 7 的英文是？",
+      "answers": [
+        "seven"
+      ],
+      "difficulty": 1,
+      "tip": "seven 七。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    },
+    {
+      "type": "text",
+      "q": "请写出“朋友”的英文。",
+      "answers": [
+        "friend"
+      ],
+      "difficulty": 1,
+      "tip": "friend 朋友。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "二年级",
+      "bank": "二年级英语"
+    }
+  ]
+}

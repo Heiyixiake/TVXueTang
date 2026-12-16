@@ -1,492 +1,482 @@
-[
-  {
-    "type": "single",
-    "q": "“铅笔”用英语怎么说？",
-    "a": [
-      "pencil",
-      "ruler",
-      "pen",
-      "eraser"
-    ],
-    "k": 0,
-    "difficulty": 1,
-    "tip": "pencil 铅笔；pen 钢笔；ruler 尺子；eraser 橡皮。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“尺子”用英语怎么说？",
-    "a": [
-      "pencil",
-      "bag",
-      "book",
-      "ruler"
-    ],
-    "k": 3,
-    "difficulty": 1,
-    "tip": "ruler 尺子。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“书包”用英语怎么说？",
-    "a": [
-      "desk",
-      "book",
-      "pen",
-      "bag"
-    ],
-    "k": 3,
-    "difficulty": 1,
-    "tip": "bag 包，schoolbag 是书包。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“黄色”用英语怎么说？",
-    "a": [
-      "red",
-      "yellow",
-      "blue",
-      "white"
-    ],
-    "k": 1,
-    "difficulty": 1,
-    "tip": "yellow 黄色。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“打开”用英语怎么说？",
-    "a": [
-      "close",
-      "open",
-      "read",
-      "write"
-    ],
-    "k": 1,
-    "difficulty": 1,
-    "tip": "open 打开；close 关上；read 读；write 写。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“坐下”用英语怎么说？",
-    "a": [
-      "come in",
-      "sit down",
-      "go out",
-      "stand up"
-    ],
-    "k": 1,
-    "difficulty": 1,
-    "tip": "sit down 坐下；stand up 起立；come in 进来；go out 出去。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“Good afternoon!” 的意思是（ ）。",
-    "a": [
-      "再见！",
-      "晚上好！",
-      "早上好！",
-      "下午好！"
-    ],
-    "k": 3,
-    "difficulty": 1,
-    "tip": "Good afternoon! 下午好！",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“How are you?” 最合适的回答是（ ）。",
-    "a": [
-      "I'm fine, thank you.",
-      "I'm nine.",
-      "Goodbye.",
-      "Yes, I am."
-    ],
-    "k": 0,
-    "difficulty": 2,
-    "tip": "How are you? 是问“你好吗？”，回答 I'm fine, thank you. 我很好，谢谢。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“What's your name?” 最合适的回答是（ ）。",
-    "a": [
-      "It's red.",
-      "My name is Amy.",
-      "Thank you.",
-      "I'm fine."
-    ],
-    "k": 1,
-    "difficulty": 2,
-    "tip": "What's your name? 问名字，回答 My name is Amy. 我叫艾米。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "I ___ a student.",
-    "a": [
-      "am",
-      "be",
-      "is",
-      "are"
-    ],
-    "k": 0,
-    "difficulty": 1,
-    "tip": "主语 I 后面用 am：I am a student.",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "She ___ my sister.",
-    "a": [
-      "am",
-      "is",
-      "be",
-      "are"
-    ],
-    "k": 1,
-    "difficulty": 1,
-    "tip": "主语 She 是第三人称单数，用 is。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "They ___ my friends.",
-    "a": [
-      "are",
-      "am",
-      "be",
-      "is"
-    ],
-    "k": 0,
-    "difficulty": 1,
-    "tip": "主语 They 是复数，用 are。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“一只猫”的英文是（ ）。",
-    "a": [
-      "a cats",
-      "a cat",
-      "two cat",
-      "an cat"
-    ],
-    "k": 1,
-    "difficulty": 1,
-    "tip": "cat 以辅音音素开头，用 a；一只猫是 a cat。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“一个苹果”的英文是（ ）。",
-    "a": [
-      "a apple",
-      "a apples",
-      "an apples",
-      "an apple"
-    ],
-    "k": 3,
-    "difficulty": 1,
-    "tip": "apple 以元音音素开头，用 an：an apple。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“two books” 的意思是（ ）。",
-    "a": [
-      "两个书包",
-      "两支笔",
-      "两本书",
-      "一本书"
-    ],
-    "k": 2,
-    "difficulty": 1,
-    "tip": "two 二，books 书（复数），合起来是两本书。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“I like red.” 的意思是（ ）。",
-    "a": [
-      "我看见红色。",
-      "我喜欢红色。",
-      "我喜欢苹果。",
-      "我喜欢蓝色。"
-    ],
-    "k": 1,
-    "difficulty": 1,
-    "tip": "I like red. 我喜欢红色。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "“This is my mother.” 的意思是（ ）。",
-    "a": [
-      "那是我的妈妈。",
-      "她是我的姐姐。",
-      "这是我的妈妈。",
-      "这是我的爸爸。"
-    ],
-    "k": 2,
-    "difficulty": 1,
-    "tip": "This is my mother. 这是我的妈妈。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "下面哪个单词是“狗”的复数形式？",
-    "a": [
-      "dog",
-      "dogss",
-      "doges",
-      "dogs"
-    ],
-    "k": 3,
-    "difficulty": 1,
-    "tip": "一般名词变复数直接加 s：dog → dogs。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "“Good evening”是“晚上好”的意思。",
-    "k": 0,
-    "difficulty": 1,
-    "tip": "Good evening 晚上好。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "“an eraser”的用法是正确的。",
-    "k": 0,
-    "difficulty": 2,
-    "tip": "eraser 以元音音素开头，前面用 an。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "He is my father. 这句话是正确的。",
-    "k": 0,
-    "difficulty": 1,
-    "tip": "He 后面用 is，句意“他是我的爸爸”。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "“pencil”的意思是“钢笔”。",
-    "k": 1,
-    "difficulty": 1,
-    "tip": "pencil 是铅笔，钢笔是 pen。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "boolean",
-    "q": "“How old are you?” 是在问对方多大年纪。",
-    "k": 0,
-    "difficulty": 1,
-    "tip": "How old are you? 你多大了？",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "single",
-    "q": "请写出“红色”的英文。",
-    "difficulty": 1,
-    "tip": "red 红色。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语",
-    "a": [
-      "yellow",
-      "red",
-      "green",
-      "blue"
-    ],
-    "k": 1
-  },
-  {
-    "type": "single",
-    "q": "请写出“再见”的英文。",
-    "difficulty": 1,
-    "tip": "goodbye 或 bye 都可以表示再见。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语",
-    "a": [
-      "hello",
-      "please",
-      "goodbye",
-      "sorry"
-    ],
-    "k": 2
-  },
-  {
-    "type": "single",
-    "q": "She ___ (be) my teacher. 填 am、is 还是 are？",
-    "difficulty": 1,
-    "tip": "主语 She 是第三人称单数，be 动词用 is。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语",
-    "a": [
-      "was",
-      "is",
-      "are",
-      "am"
-    ],
-    "k": 1
-  },
-  {
-    "type": "single",
-    "q": "请写出“学校”的英文。",
-    "difficulty": 1,
-    "tip": "school 学校。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语",
-    "a": [
-      "school",
-      "shop",
-      "park",
-      "home"
-    ],
-    "k": 0
-  },
-  {
-    "type": "single",
-    "q": "请写出“橙子”的英文。",
-    "difficulty": 1,
-    "tip": "orange 橙子（也可以表示橙色）。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语",
-    "a": [
-      "orange",
-      "apple",
-      "pear",
-      "banana"
-    ],
-    "k": 0
-  },
-  {
-    "type": "multiple",
-    "q": "下面哪些单词是颜色？",
-    "a": [
-      "green",
-      "book",
-      "red",
-      "blue",
-      "apple"
-    ],
-    "correctIndices": [
-      0,
-      2,
-      3
-    ],
-    "difficulty": 1,
-    "tip": "book 是书，apple 是苹果，不是颜色。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  },
-  {
-    "type": "multiple",
-    "q": "下面哪些句子是正确的自我介绍？",
-    "a": [
-      "My name is Tom.",
-      "I'm nine.",
-      "My name Tom.",
-      "I am a apple.",
-      "I am a student."
-    ],
-    "correctIndices": [
-      0,
-      1,
-      4
-    ],
-    "difficulty": 2,
-    "tip": "a apple 应为 an apple；My name Tom 缺少 is，应为 My name is Tom。",
-    "language": "en-US",
-    "subject": "英语",
-    "level": "三年级",
-    "bank": "三年级英语"
-  }
-]
+{
+  "name": "三年级英语",
+  "version": 2,
+  "author": "LearnOnTV",
+  "license": "CC BY 4.0",
+  "description": "基础单词、be 动词、人称代词、单复数与简单问候。",
+  "subject": "英语",
+  "level": "三年级",
+  "items": [
+    {
+      "type": "single",
+      "q": "“铅笔”用英语怎么说？",
+      "a": [
+        "pencil",
+        "ruler",
+        "pen",
+        "eraser"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "pencil 铅笔；pen 钢笔；ruler 尺子；eraser 橡皮。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“尺子”用英语怎么说？",
+      "a": [
+        "pencil",
+        "bag",
+        "book",
+        "ruler"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "ruler 尺子。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“书包”用英语怎么说？",
+      "a": [
+        "desk",
+        "book",
+        "pen",
+        "bag"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "bag 包，schoolbag 是书包。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“黄色”用英语怎么说？",
+      "a": [
+        "red",
+        "yellow",
+        "blue",
+        "white"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "yellow 黄色。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“打开”用英语怎么说？",
+      "a": [
+        "close",
+        "open",
+        "read",
+        "write"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "open 打开；close 关上；read 读；write 写。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“坐下”用英语怎么说？",
+      "a": [
+        "come in",
+        "sit down",
+        "go out",
+        "stand up"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "sit down 坐下；stand up 起立；come in 进来；go out 出去。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“Good afternoon!” 的意思是（ ）。",
+      "a": [
+        "再见！",
+        "晚上好！",
+        "早上好！",
+        "下午好！"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "Good afternoon! 下午好！",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“How are you?” 最合适的回答是（ ）。",
+      "a": [
+        "I'm fine, thank you.",
+        "I'm nine.",
+        "Goodbye.",
+        "Yes, I am."
+      ],
+      "k": 0,
+      "difficulty": 2,
+      "tip": "How are you? 是问“你好吗？”，回答 I'm fine, thank you. 我很好，谢谢。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“What's your name?” 最合适的回答是（ ）。",
+      "a": [
+        "It's red.",
+        "My name is Amy.",
+        "Thank you.",
+        "I'm fine."
+      ],
+      "k": 1,
+      "difficulty": 2,
+      "tip": "What's your name? 问名字，回答 My name is Amy. 我叫艾米。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "I ___ a student.",
+      "a": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "主语 I 后面用 am：I am a student.",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "She ___ my sister.",
+      "a": [
+        "am",
+        "is",
+        "be",
+        "are"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "主语 She 是第三人称单数，用 is。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "They ___ my friends.",
+      "a": [
+        "are",
+        "am",
+        "be",
+        "is"
+      ],
+      "k": 0,
+      "difficulty": 1,
+      "tip": "主语 They 是复数，用 are。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“一只猫”的英文是（ ）。",
+      "a": [
+        "a cats",
+        "a cat",
+        "two cat",
+        "an cat"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "cat 以辅音音素开头，用 a；一只猫是 a cat。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“一个苹果”的英文是（ ）。",
+      "a": [
+        "a apple",
+        "a apples",
+        "an apples",
+        "an apple"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "apple 以元音音素开头，用 an：an apple。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“two books” 的意思是（ ）。",
+      "a": [
+        "两个书包",
+        "两支笔",
+        "两本书",
+        "一本书"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "two 二，books 书（复数），合起来是两本书。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“I like red.” 的意思是（ ）。",
+      "a": [
+        "我看见红色。",
+        "我喜欢红色。",
+        "我喜欢苹果。",
+        "我喜欢蓝色。"
+      ],
+      "k": 1,
+      "difficulty": 1,
+      "tip": "I like red. 我喜欢红色。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "“This is my mother.” 的意思是（ ）。",
+      "a": [
+        "那是我的妈妈。",
+        "她是我的姐姐。",
+        "这是我的妈妈。",
+        "这是我的爸爸。"
+      ],
+      "k": 2,
+      "difficulty": 1,
+      "tip": "This is my mother. 这是我的妈妈。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "single",
+      "q": "下面哪个单词是“狗”的复数形式？",
+      "a": [
+        "dog",
+        "dogss",
+        "doges",
+        "dogs"
+      ],
+      "k": 3,
+      "difficulty": 1,
+      "tip": "一般名词变复数直接加 s：dog → dogs。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“Good evening”是“晚上好”的意思。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "Good evening 晚上好。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“an eraser”的用法是正确的。",
+      "k": 0,
+      "difficulty": 2,
+      "tip": "eraser 以元音音素开头，前面用 an。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "He is my father. 这句话是正确的。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "He 后面用 is，句意“他是我的爸爸”。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“pencil”的意思是“钢笔”。",
+      "k": 1,
+      "difficulty": 1,
+      "tip": "pencil 是铅笔，钢笔是 pen。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "boolean",
+      "q": "“How old are you?” 是在问对方多大年纪。",
+      "k": 0,
+      "difficulty": 1,
+      "tip": "How old are you? 你多大了？",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "text",
+      "q": "请写出“红色”的英文。",
+      "answers": [
+        "red"
+      ],
+      "difficulty": 1,
+      "tip": "red 红色。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "text",
+      "q": "请写出“再见”的英文。",
+      "answers": [
+        "goodbye",
+        "bye"
+      ],
+      "difficulty": 1,
+      "tip": "goodbye 或 bye 都可以表示再见。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "text",
+      "q": "She ___ (be) my teacher. 填 am、is 还是 are？",
+      "answers": [
+        "is"
+      ],
+      "difficulty": 1,
+      "tip": "主语 She 是第三人称单数，be 动词用 is。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "text",
+      "q": "请写出“学校”的英文。",
+      "answers": [
+        "school"
+      ],
+      "difficulty": 1,
+      "tip": "school 学校。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "text",
+      "q": "请写出“橙子”的英文。",
+      "answers": [
+        "orange"
+      ],
+      "difficulty": 1,
+      "tip": "orange 橙子（也可以表示橙色）。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "multiple",
+      "q": "下面哪些单词是颜色？",
+      "a": [
+        "green",
+        "book",
+        "red",
+        "blue",
+        "apple"
+      ],
+      "correctIndices": [
+        0,
+        2,
+        3
+      ],
+      "difficulty": 1,
+      "tip": "book 是书，apple 是苹果，不是颜色。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    },
+    {
+      "type": "multiple",
+      "q": "下面哪些句子是正确的自我介绍？",
+      "a": [
+        "My name is Tom.",
+        "I'm nine.",
+        "My name Tom.",
+        "I am a apple.",
+        "I am a student."
+      ],
+      "correctIndices": [
+        0,
+        1,
+        4
+      ],
+      "difficulty": 2,
+      "tip": "a apple 应为 an apple；My name Tom 缺少 is，应为 My name is Tom。",
+      "language": "en-US",
+      "subject": "英语",
+      "level": "三年级",
+      "bank": "三年级英语"
+    }
+  ]
+}

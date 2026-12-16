@@ -1,0 +1,90 @@
+{
+  "name": "TV学堂官方题库",
+  "description": "语文、数学 1-6 年级分级题库",
+  "banks": [
+    {
+      "name": "一年级语文",
+      "file": "chinese-grade1.json",
+      "subject": "语文",
+      "level": "一年级",
+      "count": 30
+    },
+    {
+      "name": "一年级数学",
+      "file": "math-grade1.json",
+      "subject": "数学",
+      "level": "一年级",
+      "count": 45
+    },
+    {
+      "name": "二年级语文",
+      "file": "chinese-grade2.json",
+      "subject": "语文",
+      "level": "二年级",
+      "count": 30
+    },
+    {
+      "name": "二年级数学",
+      "file": "math-grade2.json",
+      "subject": "数学",
+      "level": "二年级",
+      "count": 45
+    },
+    {
+      "name": "三年级语文",
+      "file": "chinese-grade3.json",
+      "subject": "语文",
+      "level": "三年级",
+      "count": 30
+    },
+    {
+      "name": "三年级数学",
+      "file": "math-grade3.json",
+      "subject": "数学",
+      "level": "三年级",
+      "count": 45
+    },
+    {
+      "name": "四年级语文",
+      "file": "chinese-grade4.json",
+      "subject": "语文",
+      "level": "四年级",
+      "count": 30
+    },
+    {
+      "name": "四年级数学",
+      "file": "math-grade4.json",
+      "subject": "数学",
+      "level": "四年级",
+      "count": 45
+    },
+    {
+      "name": "五年级语文",
+      "file": "chinese-grade5.json",
+      "subject": "语文",
+      "level": "五年级",
+      "count": 30
+    },
+    {
+      "name": "五年级数学",
+      "file": "math-grade5.json",
+      "subject": "数学",
+      "level": "五年级",
+      "count": 45
+    },
+    {
+      "name": "六年级语文",
+      "file": "chinese-grade6.json",
+      "subject": "语文",
+      "level": "六年级",
+      "count": 30
+    },
+    {
+      "name": "六年级数学",
+      "file": "math-grade6.json",
+      "subject": "数学",
+      "level": "六年级",
+      "count": 45
+    }
+  ]
+}

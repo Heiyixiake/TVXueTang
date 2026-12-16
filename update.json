@@ -1,0 +1,27 @@
+{
+  "version": "0.6.9",
+  "versionCode": 77,
+  "force": false,
+  "notes": "TVXueTang 中文版\n\n- 全中文界面（四端仅保留简体中文）\n- 首次启动欢迎引导页：扫码下载家长端、在这台电视上配置权限、直接开始学习、退出到电视桌面\n- 管理密码改为可选：只在进入家长设置时创建，答题看视频不需要密码\n- 家长端聚焦「开启电视权限」：通过 ADB 一键授权，不再向电视推送安装包\n- 所有 APK 固定发布到 xuetang-latest 标签，家长端下载直链长期有效\n- 修复家长端「开始开启权限」显示完成但电视端权限实际未生效（调试包名带 .debug 导致授权目标包名不一致）",
+  "publishedAt": "2026-12-15T03:00:00.000Z",
+  "assets": {
+    "tv": {
+      "name": "TVXueTang-TV.apk",
+      "url": "https://github.com/Heiyixiake/TVXueTang/releases/download/xuetang-latest/TVXueTang-TV.apk",
+      "sha256": "",
+      "size": 0
+    },
+    "mobile": {
+      "name": "TVXueTang-Mobile.apk",
+      "url": "https://github.com/Heiyixiake/TVXueTang/releases/download/xuetang-latest/TVXueTang-Mobile.apk",
+      "sha256": "",
+      "size": 0
+    },
+    "parent": {
+      "name": "TVXueTang-Parent.apk",
+      "url": "https://github.com/Heiyixiake/TVXueTang/releases/download/xuetang-latest/TVXueTang-Parent.apk",
+      "sha256": "",
+      "size": 0
+    }
+  }
+}

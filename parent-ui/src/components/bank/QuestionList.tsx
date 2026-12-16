@@ -9,7 +9,6 @@ import {
   MoreHorizontal,
   Plus,
   Search,
-  Sparkles,
   Trash2,
   Upload,
 } from 'lucide-react';
@@ -56,7 +55,6 @@ type Props = {
   onBulkDelete: () => void;
   onReset: () => void;
   onCreate: () => void;
-  onOpenAi: () => void;
   onOpenMarket: () => void;
   onOpenImport: () => void;
 };
@@ -240,8 +238,6 @@ export default function QuestionList(props: Props) {
                   <Globe className="size-3.5" />{t('bank.t301')}</Button>
                 <Button variant="outline" size="sm" onClick={props.onOpenImport}>
                   <Upload className="size-3.5" />{t('bank.t302')}</Button>
-                <Button variant="outline" size="sm" onClick={props.onOpenAi}>
-                  <Sparkles className="size-3.5" />{t('bank.t097')}</Button>
                 <Button variant="outline" size="sm" onClick={props.onCreate}>
                   <Plus className="size-3.5" />{t('bank.t303')}</Button>
               </div>

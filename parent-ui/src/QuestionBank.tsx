@@ -14,7 +14,6 @@ import {
 import { api } from './api';
 import { consumeOpenBankMarket } from './components/remote/HomeActionNotices';
 import { loadViewPref, saveViewPref, useViewPref } from './lib/view-prefs';
-import BankAutomationPanel from './BankAutomationPanel';
 import {
   activeFilterCount,
   buildQuery,
@@ -31,11 +30,7 @@ import QuestionDetailSheet from './components/bank/QuestionDetailSheet';
 import QuestionFormDialog from './components/bank/QuestionFormDialog';
 import QuestionImportDialog from './components/bank/QuestionImportDialog';
 const BankMarketDialog = lazy(() => import('./components/bank/BankMarketDialog'));
-const AiGenerateDialog = lazy(() => import('./components/bank/AiGenerateDialog'));
 import { answerOf, blank, download, MathText, questionImages } from './components/bank/shared';
-
-// GradingPage 等页面仍在从这里取这两个工具
-export { answerOf, MathText };
 
 /**
  * 题库管理页。题目多的时候（几千到几万道）不再一次性拉全量：
@@ -65,7 +60,6 @@ export default function QuestionBank({ sessionId, activeChild, answerRevision }:
   const [form, setForm] = useState<any>(null);
   const [importing, setImporting] = useState(false);
   const [marketOpen, setMarketOpen] = useState(() => consumeOpenBankMarket());
-  const [aiOpen, setAiOpen] = useState(false);
   const [remove, setRemove] = useState<any>(null);
   const [exporting, setExporting] = useState(false);
 
@@ -299,7 +293,6 @@ export default function QuestionBank({ sessionId, activeChild, answerRevision }:
             onCreate={() => startEdit()}
             onOpenMarket={() => setMarketOpen(true)}
             onOpenImport={() => setImporting(true)}
-            onOpenAi={() => setImporting(true)}
             onExport={exportBank}
             onPauseSelected={() => bulkPause.mutate({ ids: selected, enabled: false })}
             onDeleteSelected={() => bulkDelete.mutate(selected)}
@@ -307,8 +300,6 @@ export default function QuestionBank({ sessionId, activeChild, answerRevision }:
           />
         }
       />
-
-      <BankAutomationPanel sessionId={sessionId} />
 
       <QuestionList
         items={items}
@@ -346,7 +337,6 @@ export default function QuestionBank({ sessionId, activeChild, answerRevision }:
         onBulkDelete={() => bulkDelete.mutate(selected)}
         onReset={reset}
         onCreate={() => startEdit()}
-        onOpenAi={() => setImporting(true)}
         onOpenMarket={() => setMarketOpen(true)}
         onOpenImport={() => setImporting(true)}
       />
@@ -387,17 +377,6 @@ export default function QuestionBank({ sessionId, activeChild, answerRevision }:
       {marketOpen && (
         <Suspense fallback={null}>
           <BankMarketDialog open={marketOpen} onOpenChange={setMarketOpen} sessionId={sessionId} />
-        </Suspense>
-      )}
-
-      {aiOpen && (
-        <Suspense fallback={null}>
-          <AiGenerateDialog
-            open={aiOpen}
-            onOpenChange={setAiOpen}
-            sessionId={sessionId}
-            onOpenImport={() => setImporting(true)}
-          />
         </Suspense>
       )}
 

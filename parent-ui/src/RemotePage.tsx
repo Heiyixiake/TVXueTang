@@ -3,10 +3,14 @@ import { useEffect, useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import {
   BellRing,
+  BookOpen,
+  ChartColumn,
+  ChartNoAxesCombined,
   ChevronRight,
-  ClipboardCheck,
+  KeyRound,
   LockKeyhole,
   LockKeyholeOpen,
+  ShieldCheck,
   SlidersHorizontal,
 } from 'lucide-react';
 import { toast } from 'sonner';
@@ -16,7 +20,6 @@ import ReminderDialog from './components/remote/ReminderDialog';
 import HomeActionNotices from './components/remote/HomeActionNotices';
 import RemoteSummaryCard from './components/remote/RemoteSummaryCard';
 import { defaults } from './schema';
-import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import {
   Dialog,
@@ -63,12 +66,6 @@ export default function RemotePage({
   localOnly?: boolean;
 }) {
   const client = useQueryClient();
-  const reviews = useQuery({
-    queryKey: ['reviews', sessionId],
-    queryFn: () => api('/api/reviews'),
-    refetchInterval: 15000,
-  });
-  const pendingCount = reviews.data?.items?.length || 0;
   const history = useQuery({
     queryKey: ['history', sessionId],
     queryFn: () => api('/api/history?days=7'),
@@ -272,91 +269,117 @@ export default function RemotePage({
         }
       />
 
-      <section className="overflow-hidden rounded-2xl bg-card dark:border dark:border-border">
-        <button
-          type="button"
-          onClick={() => (location.hash = '/rules')}
-          className="flex w-full items-center gap-3.5 px-4 py-3.5 text-left transition-colors active:bg-accent"
-        >
-          <SlidersHorizontal className="size-[18px] shrink-0 text-foreground/75" />
-          <span className="min-w-0 flex-1 text-[15px]">{t('common.t005')}</span>
-          <span className="truncate text-sm text-muted-foreground">{planSummary}</span>
-          <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" />
-        </button>
-        <div className="ms-12 h-px bg-border/80" />
-        <button type="button" onClick={() => setReminderOpen(true)} className="flex w-full items-center gap-3.5 px-4 py-3.5 text-left transition-colors active:bg-accent">
-          <BellRing className="size-[18px] shrink-0 text-foreground/75" />
-          <span className="min-w-0 flex-1 text-[15px]">{t('reminder.entryTitle')}</span>
-          <span className="truncate text-sm text-muted-foreground">{t('reminder.entryHint')}</span>
-          <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" />
-        </button>
+      {/* 常用管理：统一的 2 列卡片网格，替代原先层层堆叠的列表行 */}
+      <section className="space-y-2.5">
+        <h2 className="px-1 text-xs font-medium text-muted-foreground">{t('home.sectionManage')}</h2>
+        <div className="grid grid-cols-2 gap-2.5">
+          <button
+            type="button"
+            onClick={() => (location.hash = '/rules')}
+            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
+          >
+            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <SlidersHorizontal className="size-[18px]" />
+            </span>
+            <span className="text-[14px] font-medium text-foreground">{t('home.cardRules')}</span>
+            <span className="line-clamp-1 text-[11px] text-muted-foreground">{planSummary}</span>
+          </button>
 
-        {pendingCount > 0 && (
-          <>
-            <div className="ms-12 h-px bg-border/80" />
-            <button
-              type="button"
-              onClick={() => (location.hash = '/grading')}
-              className="flex w-full items-center gap-3.5 px-4 py-3.5 text-left transition-colors active:bg-accent"
-            >
-              <ClipboardCheck className="size-[18px] shrink-0 text-amber-600 dark:text-amber-400" />
-              <span className="min-w-0 flex-1 text-[15px]">{t('remote.t144')}</span>
-              <Badge variant="destructive" className="h-5 px-1.5 text-[11px] tabular-nums">
-                {pendingCount}
-              </Badge>
-              <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" />
-            </button>
-          </>
-        )}
+          <button
+            type="button"
+            onClick={() => setReminderOpen(true)}
+            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
+          >
+            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <BellRing className="size-[18px]" />
+            </span>
+            <span className="text-[14px] font-medium text-foreground">{t('home.cardReminder')}</span>
+            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardReminderSub')}</span>
+          </button>
 
-        {supervisionEnabled && (!mode || mode === 'indefinite') && (
-          <>
-            <div className="ms-12 h-px bg-border/80" />
-            {mode === 'indefinite' ? (
-              <button
-                type="button"
-                disabled={run.isPending}
-                onClick={() => go('cancel', 0, t('remote.t145'))}
-                className="flex w-full items-center gap-3.5 px-4 py-3.5 text-left text-primary transition-colors active:bg-accent"
-              >
-                <LockKeyhole className="size-[18px] shrink-0" />
-                <span className="min-w-0 flex-1 text-[15px] font-medium">{t('remote.t146')}</span>
-                <ChevronRight className="size-4 shrink-0 opacity-60" />
-              </button>
-            ) : (
-              <button
-                type="button"
-                disabled={run.isPending}
-                onClick={() => setConfirmOpen(true)}
-                className="flex w-full items-center gap-3.5 px-4 py-3.5 text-left text-destructive transition-colors active:bg-accent"
-              >
-                <LockKeyholeOpen className="size-[18px] shrink-0" />
-                <span className="min-w-0 flex-1 text-[15px]">{t('remote.t147')}</span>
-                <ChevronRight className="size-4 shrink-0 opacity-60" />
-              </button>
-            )}
-          </>
-        )}
-      </section>
+          <button
+            type="button"
+            onClick={() => (location.hash = '/settings/keepalive')}
+            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
+          >
+            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <ShieldCheck className="size-[18px]" />
+            </span>
+            <span className="text-[14px] font-medium text-foreground">{t('home.cardPermissions')}</span>
+            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardPermissionsSub')}</span>
+          </button>
 
-      <section className="space-y-2">
-        <p className="px-1 text-xs font-medium text-muted-foreground">{t('remote.t148')}</p>
-        <div className="overflow-hidden rounded-2xl bg-card px-4 py-1 dark:border dark:border-border">
-          {days.length ? (
-            <div className="divide-y divide-border/60 text-sm">
-              {days.map((day: any) => (
-                <div key={day.label} className="flex items-center justify-between py-3 tabular-nums">
-                  <span className="font-medium text-foreground">{day.label}</span>
-                  <span className="text-xs text-muted-foreground">
-                    {day.answered} {t('remote.t149')} {day.accuracy}% · {Number(day.watch).toFixed(0)} {t('common.t024')}</span>
-                </div>
-              ))}
-            </div>
-          ) : (
-            <p className="py-6 text-center text-xs text-muted-foreground">{t('remote.t150')}</p>
-          )}
+          <button
+            type="button"
+            onClick={() => (location.hash = '/bank')}
+            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
+          >
+            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <BookOpen className="size-[18px]" />
+            </span>
+            <span className="text-[14px] font-medium text-foreground">{t('home.cardBank')}</span>
+            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardBankSub')}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => (location.hash = '/records')}
+            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
+          >
+            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <ChartColumn className="size-[18px]" />
+            </span>
+            <span className="text-[14px] font-medium text-foreground">{t('home.cardRecords')}</span>
+            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardRecordsSub')}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => (location.hash = '/settings/security')}
+            className="flex flex-col items-start gap-2 rounded-2xl bg-card p-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
+          >
+            <span className="flex size-9 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <KeyRound className="size-[18px]" />
+            </span>
+            <span className="text-[14px] font-medium text-foreground">{t('home.cardSecurity')}</span>
+            <span className="line-clamp-1 text-[11px] text-muted-foreground">{t('home.cardSecuritySub')}</span>
+          </button>
         </div>
       </section>
+
+      {/* 学情速览：只保留一行汇总，完整趋势在「学情」页，避免首页信息过载 */}
+      {days.length > 0 && (
+        <button
+          type="button"
+          onClick={() => (location.hash = '/records')}
+          className="flex w-full items-center gap-3 rounded-2xl bg-card px-4 py-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border"
+        >
+          <span className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-secondary text-foreground/75">
+            <ChartNoAxesCombined className="size-[18px]" />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-[14px] font-medium text-foreground">{t('home.weekSummary')}</span>
+            <span className="block text-[11px] text-muted-foreground">
+              {days.length} {t('remote.t149')} · {days[0]?.accuracy ?? 0}% · {Number(days[0]?.watch ?? 0).toFixed(0)} {t('common.t024')}
+            </span>
+          </span>
+          <ChevronRight className="size-4 shrink-0 text-muted-foreground/60" />
+        </button>
+      )}
+
+      {/* 暂停/恢复管控：从功能列表移出，按需单独呈现 */}
+      {supervisionEnabled && (!mode || mode === 'indefinite') && (
+        <button
+          type="button"
+          disabled={run.isPending}
+          onClick={() => (mode === 'indefinite' ? go('cancel', 0, t('remote.t145')) : setConfirmOpen(true))}
+          className={`flex w-full items-center gap-3 rounded-2xl bg-card px-4 py-3.5 text-left transition-colors active:bg-accent dark:border dark:border-border ${mode === 'indefinite' ? 'text-primary' : 'text-destructive'}`}
+        >
+          {mode === 'indefinite' ? <LockKeyhole className="size-[18px] shrink-0" /> : <LockKeyholeOpen className="size-[18px] shrink-0" />}
+          <span className="min-w-0 flex-1 text-[14px] font-medium">{mode === 'indefinite' ? t('remote.t146') : t('remote.t147')}</span>
+          <ChevronRight className="size-4 shrink-0 opacity-60" />
+        </button>
+      )}
 
       <Dialog open={confirmOpen} onOpenChange={setConfirmOpen}>
         <DialogContent className="max-w-md">

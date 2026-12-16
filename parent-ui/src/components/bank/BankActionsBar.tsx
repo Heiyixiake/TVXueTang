@@ -1,5 +1,5 @@
 import { t } from '@/i18n';
-import { Download, Globe, MoreHorizontal, Plus, Sparkles, Trash2, Upload } from 'lucide-react';
+import { Download, Globe, MoreHorizontal, Plus, Trash2, Upload } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import {
   DropdownMenu,
@@ -21,7 +21,6 @@ type Props = {
   onCreate: () => void;
   onOpenMarket: () => void;
   onOpenImport: () => void;
-  onOpenAi: () => void;
   onExport: () => void;
   onPauseSelected: () => void;
   onDeleteSelected: () => void;
@@ -35,8 +34,6 @@ export default function BankActionsBar(props: Props) {
         <Plus />{t('bank.t095')}</Button>
       <Button variant="secondary" size="sm" onClick={props.onOpenImport}>
         <Upload />{t('bank.t096')}</Button>
-      <Button variant="secondary" size="sm" onClick={props.onOpenAi}>
-        <Sparkles />{t('bank.t097')}</Button>
       <Button variant="secondary" size="sm" onClick={props.onOpenMarket}>
         <Globe />{t('bank.t098')}</Button>
       <DropdownMenu>

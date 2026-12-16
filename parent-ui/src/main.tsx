@@ -27,7 +27,6 @@ const CHILD_SCOPED_PAGES=new Set<PageId>(['remote','rules','wrong','records']);
 const RulesPage=lazy(()=>import('./RulesPage'));
 const QuestionBank=lazy(()=>import('./QuestionBank'));
 const WrongBookPage=lazy(()=>import('./WrongBookPage'));
-const GradingPage=lazy(()=>import('./GradingPage'));
 const RecordsPage=lazy(()=>import('./RecordsPage'));
 const DevicesPage=lazy(()=>import('./DevicesPage'));
 import './styles.css';
@@ -91,8 +90,6 @@ const searchEntries:SearchEntry[]=[
  {id:'rules-guard-settings',page:'rules',get where() { return t('app.t066'); },get title() { return t('app.t067'); },get keywords() { return t('app.t068'); }},
  {id:'bank',page:'bank',get where() { return t('common.t003'); },get title() { return t('app.t069'); },get keywords() { return t('app.t070'); }},
  {id:'bank-import',page:'bank',get where() { return t('app.t071'); },get title() { return t('app.t072'); },get keywords() { return t('app.t073'); }},
- {id:'bank-ai',page:'bank',get where() { return t('app.t074'); },get title() { return t('app.t075'); },get keywords() { return t('app.t076'); }},
- {id:'bank-auto',page:'bank',get where() { return t('app.t077'); },get title() { return t('automation.t007'); },get keywords() { return t('app.t078'); }},
  {id:'wrong',page:'wrong',get where() { return t('nav.t007'); },get title() { return t('app.t079'); },get keywords() { return t('app.t080'); }},
  {id:'records',page:'records',get where() { return t('nav.t011'); },get title() { return t('app.t083'); },get keywords() { return t('app.t084'); }},
 ];
@@ -266,8 +263,7 @@ function Dashboard({sessionId,logout,onSwitchHost}:{sessionId:number,logout:()=>
  // 安装更新时设备端进程会重启约十秒，/api/state 会短暂失败；读取安装状态，把「安装中短暂离线」和真的连不上设备区分开。
  const updateSnapshot=useQuery({queryKey:['update',sessionId],queryFn:()=>api('/api/update'),enabled:false});
  const device=useQuery({queryKey:['device',sessionId],queryFn:()=>api('/api/device')});
- const reviews=useQuery({queryKey:['reviews',sessionId],queryFn:()=>api('/api/reviews'),refetchInterval:15000});
- const pending=reviews.data?.items?.length||0;
+ const pending=0;
  const installingNow=!!updateSnapshot.data&&(updateSnapshot.data.installState==='downloading'||updateSnapshot.data.installState==='installing')&&Date.now()-updateSnapshot.dataUpdatedAt<120000;
  const offline=!!state.error;
  const [offlineSince,setOfflineSince]=useState(0);
@@ -328,7 +324,6 @@ function Dashboard({sessionId,logout,onSwitchHost}:{sessionId:number,logout:()=>
       {page==='rules'&&<RulesPage key={`${sessionId}-${state.data?.activeChild??''}`} state={state.data} sessionId={sessionId} switchingChild={switchingChild}/>}
       {page==='bank'&&<QuestionBank key={sessionId} sessionId={sessionId} activeChild={state.data?.activeChild} answerRevision={answerRevision}/>}
       {page==='wrong'&&<WrongBookPage sessionId={sessionId} state={state.data}/>}
-      {page==='grading'&&<GradingPage sessionId={sessionId}/>}
       {page==='records'&&<RecordsPage sessionId={sessionId}/>}
       {page==='devices'&&<DevicesPage sessionId={sessionId} device={device.data} questionCount={state.data?.questions} onSwitchHost={onSwitchHost}/>}
      </Suspense>

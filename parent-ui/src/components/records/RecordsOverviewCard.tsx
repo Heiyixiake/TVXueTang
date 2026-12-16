@@ -1,5 +1,5 @@
 import { t } from '@/i18n';
-import { Flame, RefreshCw, Sparkles, TrendingDown, TrendingUp } from 'lucide-react';
+import { Flame, RefreshCw, TrendingDown, TrendingUp } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
@@ -15,7 +15,6 @@ type Props = {
   dueCount: number;
   wrongCount: number;
   onRefresh: () => void;
-  onPracticeWrong: () => void;
 };
 
 export default function RecordsOverviewCard({
@@ -28,7 +27,6 @@ export default function RecordsOverviewCard({
   dueCount,
   wrongCount,
   onRefresh,
-  onPracticeWrong,
 }: Props) {
   return (
     <section
@@ -142,9 +140,9 @@ export default function RecordsOverviewCard({
                 variant="secondary"
                 size="sm"
                 className="h-7 gap-1 px-2 text-xs"
-                onClick={onPracticeWrong}
+                onClick={() => { location.hash = '/wrong'; }}
               >
-                <Sparkles className="size-3" />{t('records.t049')}</Button>
+                {t('records.t049')}</Button>
             )}
           </dd>
         </div>

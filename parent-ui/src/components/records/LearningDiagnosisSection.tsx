@@ -1,7 +1,7 @@
 import { t } from '@/i18n';
 import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import { ChevronRight, LoaderCircle, Sparkles } from 'lucide-react';
+import { ChevronRight, LoaderCircle } from 'lucide-react';
 import { api } from '@/api';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { Badge } from '@/components/ui/badge';
@@ -14,7 +14,6 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog';
 import { FieldDescription } from '@/components/ui/field';
-import type { AiGeneratePreset } from '@/components/bank/AiGenerateDialog';
 import { answerOf, MathText } from '@/components/bank/shared';
 import { accuracyTone, clampPercent, toNumber } from './record-metrics';
 
@@ -31,14 +30,12 @@ type Props = {
   maturity: { unseen: number; learning: number; young: number; mature: number; total: number };
   bySubject: any[];
   hardQuestions: any[];
-  onSelectAiPreset: (preset: AiGeneratePreset) => void;
 };
 
 export default function LearningDiagnosisSection({
   maturity,
   bySubject,
   hardQuestions,
-  onSelectAiPreset,
 }: Props) {
   const { unseen: matUnseen, learning: matLearning, young: matYoung, mature: matMature, total: matTotal } = maturity;
   const [detailSubject, setDetailSubject] = useState<SubjectSummary | null>(null);
@@ -203,21 +200,6 @@ export default function LearningDiagnosisSection({
                       className="me-1.5 inline-flex h-5 align-middle px-1.5 text-[11px] font-normal tabular-nums"
                     >{t('records.t031')} {wrongTimes} {t('common.t010')}</Badge>
                     <MathText text={q.q || t('records.t032')} className="inline whitespace-pre-wrap align-middle" />
-                    <button
-                      type="button"
-                      className="ms-1.5 inline-flex h-6 items-center gap-1 rounded-full border border-border bg-secondary/60 px-2 align-middle text-[11px] font-medium text-foreground transition-colors hover:bg-secondary"
-                      onClick={() =>
-                        onSelectAiPreset({
-                          fromWrongBook: true,
-                          subject: q.subject || '',
-                          level: q.level || '',
-                          bank: q.bank ? t('records.t033', { p1: q.bank }) : t('bank.t023'),
-                          topic: t('records.t034', { p1: q.subject || '' }).trim(),
-                          extra: t('records.t035', { p1: String(q.q || '').slice(0, 120) }),
-                        })
-                      }
-                    >
-                      <Sparkles className="size-3 text-primary" />{t('records.t036')}</button>
                   </div>
                   <div className="mt-1 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-muted-foreground">
                     {q.subject && <span>{q.subject}</span>}
@@ -314,21 +296,6 @@ export default function LearningDiagnosisSection({
           </div>
           <DialogFooter>
             <Button variant="outline" onClick={() => setDetailSubject(null)}>{t('bank.t094')}</Button>
-            {detailSubject && (
-              <Button
-                onClick={() => {
-                  const target = detailSubject;
-                  setDetailSubject(null);
-                  onSelectAiPreset({
-                    fromWrongBook: target.wrong > 0,
-                    subject: target.subject === '未分类' ? '' : target.subject,
-                    topic: target.wrong > 0 ? '' : t('records.t047', { p1: target.subject }),
-                    bank: target.wrong > 0 ? t('records.t048', { p1: target.subject }) : '默认题库',
-                  });
-                }}
-              >
-                <Sparkles className="size-3.5" />{t('records.t049')}</Button>
-            )}
           </DialogFooter>
         </DialogContent>
       </Dialog>

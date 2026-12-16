@@ -243,11 +243,6 @@ export function BottomNav({
         >
           <LayoutGrid />
           <span>{t('nav.t023')}</span>
-          {pending > 0 && (
-            <Badge className="badge" variant="destructive">
-              {pending > 99 ? '99+' : pending}
-            </Badge>
-          )}
         </Button>
       </nav>
       <Sheet open={moreOpen} onOpenChange={setMoreOpen}>

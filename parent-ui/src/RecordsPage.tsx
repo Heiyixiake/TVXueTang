@@ -1,9 +1,8 @@
 import { t } from '@/i18n';
-import { lazy, Suspense, useState } from 'react';
+import { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { api } from './api';
 import { useViewPref } from './lib/view-prefs';
-import type { AiGeneratePreset } from './components/bank/AiGenerateDialog';
 import CoverageCard from './components/records/CoverageCard';
 import LearningDiagnosisSection from './components/records/LearningDiagnosisSection';
 import LearningTrendsSection, { type DailyPracticePoint } from './components/records/LearningTrendsSection';
@@ -12,10 +11,7 @@ import UsageDetailsSection from './components/records/UsageDetailsSection';
 import { clampPercent, toNumber, type EventItem, type HistoryDay } from './components/records/record-metrics';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
-const AiGenerateDialog = lazy(() => import('./components/bank/AiGenerateDialog'));
-
 export default function RecordsPage({ sessionId }: { sessionId: number }) {
-  const [aiPreset, setAiPreset] = useState<AiGeneratePreset | null>(null);
   const [tab, setTab] = useViewPref<'learning' | 'usage'>(
     'records.tab',
     'learning',
@@ -136,7 +132,6 @@ export default function RecordsPage({ sessionId }: { sessionId: number }) {
         dueCount={dueCount}
         wrongCount={wrongCount}
         onRefresh={refreshAll}
-        onPracticeWrong={() => setAiPreset({ fromWrongBook: true })}
       />
 
       <Tabs value={tab} onValueChange={v => setTab(v as 'learning' | 'usage')} className="space-y-4">
@@ -156,7 +151,6 @@ export default function RecordsPage({ sessionId }: { sessionId: number }) {
             maturity={maturityStats}
             bySubject={bySubject}
             hardQuestions={hardQuestions}
-            onSelectAiPreset={() => {}}
           />
           <LearningTrendsSection daily14={daily14} forecast={forecast} />
           <CoverageCard sessionId={sessionId} />
@@ -175,19 +169,6 @@ export default function RecordsPage({ sessionId }: { sessionId: number }) {
           />
         </TabsContent>
       </Tabs>
-
-      {aiPreset && (
-        <Suspense fallback={null}>
-          <AiGenerateDialog
-            open={!!aiPreset}
-            onOpenChange={open => {
-              if (!open) setAiPreset(null);
-            }}
-            sessionId={sessionId}
-            initialPreset={aiPreset}
-          />
-        </Suspense>
-      )}
     </div>
   );
 }

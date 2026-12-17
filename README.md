@@ -101,6 +101,7 @@ update.json           应用内更新清单
 - **家长端导入提示词复制兼容局域网 HTTP**：改用 `copyText`（原生桥 → Clipboard API → `execCommand`），剪贴板不可用时弹出手动复制对话框；AI 出题卡片、规则页标题/副标题/提示与默认题库名全部走 `t()`（新增 `bank.t379`–`bank.t385`、`rules.t138`–`rules.t140`）。
 - **家长端设置页拆包懒加载**：`SettingsPage` 改为独立异步分包，分组元数据抽到轻量 `settings-sections.ts` 留在入口包；入口体积由 ~880 KB 降至 ~729 KB，设置页独立分包 ~89 KB。
 - **测试桩同步**：`feedback-flow.test.mjs` 补齐 `answerSeparator` / `speechSeparator` 模拟，`npm test` 全部通过。
+- **家长端导航精简**：移除底部导航和「更多」弹层，所有入口整合进首页「常用管理」的 8 张卡片（奖励规则 / 题库管理 / 错题本 / 学情报告 / 弹窗提醒 / 权限修复 / 安全密码 / 设置）；子页面顶部提供返回按钮；页面切换增加淡出、淡入过渡动画。
 
 ### 2026-12-16
 
